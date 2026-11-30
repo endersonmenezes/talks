@@ -82,12 +82,12 @@ Contar 15 ocorrências de `### Evolução até a banca (30/11)` e conferir que t
 ### Task 3: Artes e textos de convite
 
 **Files:**
-- Create: `courses/escola-de-ti/classes/2026/final_jury_presentation_class_a.svg`
-- Create: `courses/escola-de-ti/classes/2026/final_jury_presentation_class_a.png`
-- Create: `courses/escola-de-ti/classes/2026/final_jury_presentation_class_b.svg`
-- Create: `courses/escola-de-ti/classes/2026/final_jury_presentation_class_b.png`
+- Create: `courses/escola-de-ti/classes/2026/src/final_jury_presentation_class_a.svg`
+- Create: `courses/escola-de-ti/classes/2026/src/final_jury_presentation_class_a.png`
+- Create: `courses/escola-de-ti/classes/2026/src/final_jury_presentation_class_b.svg`
+- Create: `courses/escola-de-ti/classes/2026/src/final_jury_presentation_class_b.png`
 - Create: `courses/escola-de-ti/classes/2026/final_jury_presentation_promotion.md`
-- Create: `courses/escola-de-ti/classes/2026/unicesumar_logo_dark.svg`
+- Create: `courses/escola-de-ti/classes/2026/src/unicesumar_logo_dark.svg`
 
 **Interfaces:**
 - Consumes: datas e locais confirmados no design e no cronograma.
