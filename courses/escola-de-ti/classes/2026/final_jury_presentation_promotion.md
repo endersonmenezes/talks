@@ -26,33 +26,41 @@ Convidamos estudantes, docentes, profissionais de tecnologia, empresas e toda a 
 
 ---
 
-## WhatsApp — Turma A (enviar em 30/11)
+## WhatsApp — Turma A (para envio hoje)
 
-*Banca Final — Escola de TI | Turma A*
+🎓 *Banca Final — Escola de TI | Turma A*
 
-Amanhã, 8 equipes de Engenharia de Software apresentarão os projetos desenvolvidos na disciplina. Venha acompanhar os pitches e as perguntas da banca.
+✨ *8 equipes* de Engenharia de Software vão apresentar os projetos desenvolvidos na disciplina. Venha acompanhar os pitches e as perguntas da banca.
 
-*Data:* 01/12/2026, terça-feira
+📅 *Data:* 01/12/2026, terça-feira
 
-*Horário:* 19h
+⏰ *Horário:* 19h
 
-*Local:* Auditório Dona Etelvina — Bloco 7, UniCesumar, Maringá
+📍 *Local:* Auditório Dona Etelvina — Bloco 7, UniCesumar, Maringá
 
-Evento aberto à comunidade. A ordem das equipes será definida por sorteio ao vivo. Traga colegas e venha conhecer as soluções!
+🎤 *Formato:* 10 min de pitch + 8 min de perguntas
 
-## WhatsApp — Turma B (enviar em 01/12)
+🎲 *Ordem das equipes:* sorteio ao vivo no início da noite
 
-*Banca Final — Escola de TI | Turma B*
+🤝 *Evento aberto à comunidade!* Traga colegas e venha conhecer as soluções!
 
-Amanhã, 7 equipes de Engenharia de Software apresentarão os projetos desenvolvidos na disciplina. Venha acompanhar os pitches e as perguntas da banca.
+## WhatsApp — Turma B (para envio hoje)
 
-*Data:* 02/12/2026, quarta-feira
+🎓 *Banca Final — Escola de TI | Turma B*
 
-*Horário:* 19h
+✨ *7 equipes* de Engenharia de Software vão apresentar os projetos desenvolvidos na disciplina. Venha acompanhar os pitches e as perguntas da banca.
 
-*Local:* Auditório Dona Etelvina — Bloco 7, UniCesumar, Maringá
+📅 *Data:* 02/12/2026, quarta-feira
 
-Evento aberto à comunidade. A ordem das equipes será definida por sorteio ao vivo. Traga colegas e venha conhecer as soluções!
+⏰ *Horário:* 19h
+
+📍 *Local:* Auditório Dona Etelvina — Bloco 7, UniCesumar, Maringá
+
+🎤 *Formato:* 10 min de pitch + 8 min de perguntas
+
+🎲 *Ordem das equipes:* sorteio ao vivo no início da noite
+
+🤝 *Evento aberto à comunidade!* Traga colegas e venha conhecer as soluções!
 
 ---
 

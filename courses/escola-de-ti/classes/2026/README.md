@@ -35,7 +35,8 @@ classes/2026/
 ├── final_jury_presentation_class_a.svg
 ├── final_jury_presentation_class_b.png
 ├── final_jury_presentation_class_b.svg
-└── final_jury_presentation_promotion.md
+├── final_jury_presentation_promotion.md
+└── unicesumar_logo_dark.svg
 ```
 
 Cada pasta/ano guarda o registro das equipes daquele período. Materiais das equipes (artefatos, relatórios de Clockify, apresentações) devem ser anexados à nota da respectiva turma ou da equipe.
@@ -45,6 +46,7 @@ Cada pasta/ano guarda o registro das equipes daquele período. Materiais das equ
 - [Textos para LinkedIn e WhatsApp](final_jury_presentation_promotion.md)
 - Turma A: [arte PNG](final_jury_presentation_class_a.png) · [fonte SVG](final_jury_presentation_class_a.svg)
 - Turma B: [arte PNG](final_jury_presentation_class_b.png) · [fonte SVG](final_jury_presentation_class_b.svg)
+- [Logo UniCesumar para fundo escuro](unicesumar_logo_dark.svg)
 
 As artes têm 1200×1500 px. Os textos estão em português; os nomes dos arquivos
 seguem o padrão em inglês.

@@ -12,7 +12,7 @@ Preparar as bancas finais de 01 e 02/12/2026, retirando a ordem previamente atri
 - Atualizar os repositórios locais por `git fetch`, sem checkout, commits ou alterações nos projetos das equipes. Comparar o corte de 08/11 com os branches principais/de desenvolvimento disponíveis em 30/11.
 - Acrescentar uma seção de evolução em cada uma das 15 fichas privadas e um panorama no README das equipes. Evidências posteriores não alteram retroativamente a Avaliação 5.
 - Criar duas artes de convite, uma por turma, em SVG e PNG vertical 1200×1500, mais textos para LinkedIn e WhatsApp em `classes/2026/final_jury_presentation_promotion.md`.
-- As artes usarão composição editorial original, sem logotipo oficial, com fundo escuro, contraste alto, data em destaque, horário, Auditório Dona Etelvina — Bloco 7 e evento aberto à comunidade.
+- As artes usarão composição editorial original com o logotipo oficial fornecido para fundo escuro, contraste alto, data em destaque, horário, Auditório Dona Etelvina — Bloco 7 e evento aberto à comunidade.
 
 ## Abordagens consideradas
 

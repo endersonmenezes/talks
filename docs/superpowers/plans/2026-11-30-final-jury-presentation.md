@@ -87,6 +87,7 @@ Contar 15 ocorrências de `### Evolução até a banca (30/11)` e conferir que t
 - Create: `courses/escola-de-ti/classes/2026/final_jury_presentation_class_b.svg`
 - Create: `courses/escola-de-ti/classes/2026/final_jury_presentation_class_b.png`
 - Create: `courses/escola-de-ti/classes/2026/final_jury_presentation_promotion.md`
+- Create: `courses/escola-de-ti/classes/2026/unicesumar_logo_dark.svg`
 
 **Interfaces:**
 - Consumes: datas e locais confirmados no design e no cronograma.
@@ -94,7 +95,7 @@ Contar 15 ocorrências de `### Evolução até a banca (30/11)` e conferir que t
 
 - [ ] **Step 1: Criar a identidade visual em SVG**
 
-Gerar duas peças editoriais originais, sem logo oficial, com “Bancas Finais — Escola de TI”, Turma A/B, 01/12 ou 02/12, 19h, Auditório Dona Etelvina — Bloco 7, UniCesumar, quantidade de equipes e “Evento aberto à comunidade”.
+Gerar duas peças editoriais originais com o logotipo oficial fornecido para fundo escuro, “Bancas Finais — Escola de TI”, Turma A/B, 01/12 ou 02/12, 19h, Auditório Dona Etelvina — Bloco 7, UniCesumar, quantidade de equipes e “Evento aberto à comunidade”.
 
 - [ ] **Step 2: Exportar para PNG e inspecionar**
 
