@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+  <title id="title">Convite — Banca Final da Turma A — Escola de TI</title>
+  <desc id="desc">Banca final em 1 de dezembro de 2026, às 19 horas, no Auditório Dona Etelvina, Bloco 7, UniCesumar. Oito equipes. Evento aberto à comunidade.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.55" stop-color="#0b1729"/>
+      <stop offset="1" stop-color="#101b31"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#36e0c1" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#36e0c1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#9bb4cc" stroke-opacity="0.13" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#bg)"/>
+  <rect width="1200" height="1500" fill="url(#grid)"/>
+  <circle cx="1070" cy="260" r="390" fill="url(#glow)"/>
+  <circle cx="90" cy="1290" r="330" fill="url(#glow)" opacity="0.45"/>
+  <path d="M88 88H1112" stroke="#36e0c1" stroke-width="3"/>
+  <text x="88" y="146" fill="#b8c8da" font-family="DejaVu Sans, sans-serif" font-size="23" letter-spacing="3">UNICESUMAR · ENGENHARIA DE SOFTWARE</text>
+  <rect x="88" y="196" width="348" height="52" rx="26" fill="#36e0c1"/>
+  <text x="112" y="231" fill="#07111f" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">CONVITE · BANCA FINAL</text>
+  <text x="82" y="382" fill="#f5f8fc" font-family="DejaVu Sans, sans-serif" font-size="124" font-weight="700" letter-spacing="-5">ESCOLA</text>
+  <text x="82" y="506" fill="#f5f8fc" font-family="DejaVu Sans, sans-serif" font-size="142" font-weight="700" letter-spacing="-6">DE TI</text>
+  <rect x="866" y="326" width="246" height="168" rx="30" fill="none" stroke="#36e0c1" stroke-width="3"/>
+  <text x="897" y="374" fill="#b8c8da" font-family="DejaVu Sans, sans-serif" font-size="22" letter-spacing="3">TURMA</text>
+  <text x="1045" y="467" fill="#36e0c1" font-family="DejaVu Sans, sans-serif" font-size="112" font-weight="700" text-anchor="middle">A</text>
+  <text x="82" y="742" fill="#36e0c1" font-family="DejaVu Sans, sans-serif" font-size="188" font-weight="700" letter-spacing="-8">01</text>
+  <text x="326" y="645" fill="#f5f8fc" font-family="DejaVu Sans, sans-serif" font-size="54" font-weight="700">DEZEMBRO</text>
+  <text x="330" y="700" fill="#b8c8da" font-family="DejaVu Sans, sans-serif" font-size="27" letter-spacing="3">TERÇA-FEIRA · 2026</text>
+  <path d="M790 594V726" stroke="#385069" stroke-width="2"/>
+  <text x="850" y="701" fill="#f5f8fc" font-family="DejaVu Sans, sans-serif" font-size="94" font-weight="700">19H</text>
+  <path d="M88 790H1112" stroke="#385069" stroke-width="2"/>
+  <text x="88" y="850" fill="#f5f8fc" font-family="DejaVu Sans, sans-serif" font-size="31" font-weight="700">8 EQUIPES</text>
+  <text x="330" y="850" fill="#b8c8da" font-family="DejaVu Sans, sans-serif" font-size="26">10 MIN PITCH + 8 MIN PERGUNTAS</text>
+  <text x="1112" y="892" fill="#36e0c1" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="end" letter-spacing="1">1 MIN PARA TROCAS</text>
+  <path d="M100 944H1100" stroke="#36e0c1" stroke-opacity="0.55" stroke-width="3"/>
+  <g fill="#07111f" stroke="#36e0c1" stroke-width="4">
+    <circle cx="100" cy="944" r="13"/><circle cx="243" cy="944" r="13"/>
+    <circle cx="386" cy="944" r="13"/><circle cx="529" cy="944" r="13"/>
+    <circle cx="672" cy="944" r="13"/><circle cx="815" cy="944" r="13"/>
+    <circle cx="958" cy="944" r="13"/><circle cx="1100" cy="944" r="13"/>
+  </g>
+  <rect x="72" y="1030" width="1056" height="232" rx="30" fill="#111f34" stroke="#385069" stroke-width="2"/>
+  <rect x="72" y="1030" width="10" height="232" rx="5" fill="#36e0c1"/>
+  <text x="116" y="1084" fill="#36e0c1" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" letter-spacing="3">ONDE</text>
+  <text x="112" y="1147" fill="#f5f8fc" font-family="DejaVu Sans, sans-serif" font-size="43" font-weight="700">Auditório Dona Etelvina</text>
+  <text x="116" y="1207" fill="#b8c8da" font-family="DejaVu Sans, sans-serif" font-size="28">Bloco 7 · UniCesumar · Maringá</text>
+  <text x="88" y="1362" fill="#f5f8fc" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" letter-spacing="1">EVENTO ABERTO À COMUNIDADE</text>
+  <text x="88" y="1410" fill="#b8c8da" font-family="DejaVu Sans, sans-serif" font-size="24">Projetos, ideias e engenharia em demonstração.</text>
+</svg>
