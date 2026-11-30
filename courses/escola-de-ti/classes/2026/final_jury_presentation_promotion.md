@@ -66,8 +66,8 @@ Convidamos estudantes, docentes, profissionais de tecnologia, empresas e toda a 
 
 ## Artes para anexar
 
-- **Turma A:** `final_jury_presentation_class_a.png` — 1200×1500 px.
-- **Turma B:** `final_jury_presentation_class_b.png` — 1200×1500 px.
+- **Turma A:** `src/final_jury_presentation_class_a.png` — 1200×1500 px.
+- **Turma B:** `src/final_jury_presentation_class_b.png` — 1200×1500 px.
 
 ### Texto alternativo — Turma A
 
