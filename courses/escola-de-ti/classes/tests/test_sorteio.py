@@ -1,3 +1,4 @@
+import ast
 import hashlib
 import io
 import subprocess
@@ -41,6 +42,16 @@ class SorteioTest(unittest.TestCase):
         path = Path(directory) / "teams.md"
         path.write_text(content, encoding="utf-8")
         return path
+
+    def test_annotations_are_postponed_for_python_39_compatibility(self):
+        tree = ast.parse(SCRIPT.read_text(encoding="utf-8"))
+        has_postponed_annotations = any(
+            isinstance(node, ast.ImportFrom)
+            and node.module == "__future__"
+            and any(alias.name == "annotations" for alias in node.names)
+            for node in tree.body
+        )
+        self.assertTrue(has_postponed_annotations)
 
     def test_load_teams_reads_class_headings(self):
         with tempfile.TemporaryDirectory() as directory:
