@@ -11,7 +11,7 @@ tags:
   - resource/teaching
   - status/active
 created: 2026-09-07
-updated: 2026-11-24
+updated: 2026-12-01
 ---
 # Escola de TI
 
@@ -40,9 +40,11 @@ Simula o dia a dia de trabalho e a organização de um projeto de software, dese
 | [`evaluation/question_bank_evaluation_05.md`](evaluation/question_bank_evaluation_05.md) | ❓ **Banco de questões de exemplo** (estudo para a Avaliação 5) |
 | [`evaluation/evaluation_06_jury_presentation.md`](evaluation/evaluation_06_jury_presentation.md) | 📊 **Avaliação 6** — Banca de Apresentação (auditório Dona Etelvina, com jurados) |
 | [`evaluation/jury_scorecard.md`](evaluation/jury_scorecard.md) | 🏆 **Ficha dos jurados** (estilo hackathon) |
+| [`evaluation/templates/jury_presentation_template.md`](evaluation/templates/jury_presentation_template.md) | 🧩 **Modelo anual da banca** — jurados, sorteio, horários e fechamento |
 | [`evaluation/individual_recovery_2026.md`](evaluation/individual_recovery_2026.md) | 🧭 **Recuperação individual** — prova prática de 7 dias + entrevista presencial (50% cada) |
-| [`evaluation/exam-escola-ti/`](evaluation/exam-escola-ti/) | 🧪 **Sistema de provas** (submódulo público, v1.6.0) — template único + pastas de ano `exams/<ano>/<track>/` via issueops |
-| [`evaluation/teacher-escola-ti/`](evaluation/teacher-escola-ti/) | 🔒 **Material do docente** (submódulo privado, v1.11.1) — decisões, riscos, roteiros, **suítes escondidas** (`suites/<ano>/<track>/`) e guia de correção |
+| [`evaluation/exam-escola-ti/`](evaluation/exam-escola-ti/) | 🧪 **Sistema de provas** (submódulo público) — template único + pastas de ano `exams/<ano>/<track>/` via issueops |
+| [`evaluation/teacher-escola-ti/`](evaluation/teacher-escola-ti/) | 🔒 **Material do docente** (submódulo privado) — decisões, riscos, roteiros, **suítes escondidas** (`suites/<ano>/<track>/`) e guia de correção |
+| [`classes/README.md`](classes/README.md) | 🗂️ **Guia anual** — estrutura das turmas e sorteio reprodutível |
 | [`classes/2026/README.md`](classes/2026/README.md) | 🏫 **Turmas 2026** — registro das equipes por turma (A: 8 equipes, B: 7 equipes) |
 
 ## 🗺️ Mapa de Navegação
@@ -60,6 +62,7 @@ escola-de-ti/
     ├── evaluation_01..06      ← 6 métodos de avaliação (notas e regras de cada um)
     ├── question_bank_evaluation_05.md  ← questões de exemplo (estudo p/ Avaliação 5)
     ├── jury_scorecard.md          ← ficha hackathon dos jurados (Avaliação 6)
+    ├── templates/                 ← modelos públicos reutilizáveis por ano
     ├── individual_recovery_2026.md ← guia público da recuperação (7 dias + entrevista)
     ├── exam-escola-ti/            ← (submódulo público) sistema de provas:
     │                                template único + exams/<ano>/<track>/ (overlay no dia da prova)
@@ -75,11 +78,15 @@ escola-de-ti/
         ├── track-02-debugging/   ← prova de debugging (Java; repo com erros, gabarito, containers)
         └── track-03-crud/    ← prova de CRUD com juiz de testes (suíte pública + implementação de referência)
 
-classes/2026/                     ← registro das turmas de 2026
-├── class_a.md                   ← 8 equipes (Anjo Nexus, Ergane, Limio, Nexus Athlete, Sauf BR, Synapse, Uniclass, Vitryne)
-└── class_b.md                   ← 7 equipes (Cromocard, Lhamalog, Hospet, Mindliner, Busca Peça, Steely, Jaguara)
+classes/                           ← registros anuais e sorteio reprodutível
+├── README.md                      ← guia para preparar o próximo ano
+├── sorteio.py                     ← CLI com seed, separada por turma
+└── 2026/
+    ├── teams.md                   ← propósitos e membros das 15 equipes
+    ├── class_a.md                 ← 8 equipes da Turma A
+    └── class_b.md                 ← 7 equipes da Turma B
 ```
 
 **Para agents:** o material é 100% Markdown + exemplos de código executáveis. Os arquivos de avaliação (`evaluation_0X`) são a fonte da verdade sobre notas e regras; os exemplos em `practical_exam/examples/` ilustram o formato e **não refletem os problemas reais da prova** — as provas reais são publicadas como `exams/<ano>/<track>/` no submódulo `exam-escola-ti` **apenas no dia da prova**.
 
-> ⚖️ Pesos e composição da nota final: **a definir** (ver `note_evaluation.md` quando criado).
+> ⚖️ Pesos e composição da nota final: **a definir antes do fechamento da disciplina**.

@@ -1,0 +1,63 @@
+---
+title: "Escola de TI — Classes"
+type: index
+status: active
+area: career
+project: escola-de-ti
+tags:
+  - kind/index
+  - area/career
+  - project/escola-de-ti
+  - resource/teaching
+  - status/active
+created: 2026-12-01
+updated: 2026-12-01
+---
+# Turmas por ano
+
+Cada ano possui uma pasta `classes/<ano>/` com o índice, as turmas e o resumo
+público das equipes. O script [`sorteio.py`](sorteio.py) fica na raiz de
+`classes/` e pode ser reutilizado sem alteração.
+
+## Anos
+
+- [2026](2026/README.md) — 2 turmas, 15 equipes e banca final registrada.
+
+## Preparar um novo ano
+
+1. Criar `classes/<ano>/teams.md` com `## Turma A` e `## Turma B`; cada equipe
+   deve ter um título `### Nome da Equipe`. Manter nesse arquivo somente dados
+   públicos, como propósito, membros e contas do GitHub já autorizadas.
+2. Criar `<ano>/README.md` e os registros das turmas, seguindo a estrutura de
+   2026 e adaptando datas, quantidades e links.
+3. Testar a leitura e realizar o sorteio:
+
+   ```bash
+   cd courses/escola-de-ti/classes
+   python3 sorteio.py <ano> "<seed escolhida ao vivo>"
+   ```
+
+4. Guardar no documento da avaliação o ano, a seed exata e a ordem impressa.
+   Para a banca final, copiar
+   `evaluation/templates/jury_presentation_template.md` e preencher seus campos.
+5. Executar `python3 -m unittest discover -s courses/escola-de-ti/classes/tests -v`
+   a partir da raiz do repositório antes de publicar alterações no script ou na
+   fonte de equipes usada pelos testes.
+
+## Estrutura
+
+```text
+classes/
+├── README.md
+├── sorteio.py
+├── tests/
+│   └── test_sorteio.py
+└── <ano>/
+    ├── README.md
+    ├── class_a.md
+    ├── class_b.md
+    ├── teams.md
+    └── src/
+```
+
+Não mover dados privados, notas ou relatórios do teacher para esta árvore pública.

@@ -28,6 +28,7 @@ Espaço dedicado às turmas de 2026 da disciplina **Escola de TI** (Engenharia d
 
 ```
 classes/
+├── README.md
 ├── sorteio.py
 ├── tests/
 │   └── test_sorteio.py
@@ -64,6 +65,12 @@ python3 sorteio.py 2026 "banca-final"
 O mesmo ano e a mesma seed sempre produzem a mesma ordem, inclusive ao executar
 o script a partir de outro diretório. Use uma seed diferente para um novo sorteio.
 
+## Resultado das bancas finais
+
+- [Composição dos seis jurados, seed e ordem completa das apresentações](../../evaluation/evaluation_06_jury_presentation.md)
+- Seed utilizada pelas duas turmas: `corinthians`.
+- O documento da Avaliação 6 preserva os horários, as trocas de 1 minuto e as reservas.
+
 ## Divulgação das bancas finais
 
 - [Textos para LinkedIn e WhatsApp](final_jury_presentation_promotion.md)
@@ -91,7 +98,7 @@ perguntas, com datas, equipes e horários definidos no calendário.
 - ~~03/11/2026 (ter)~~ — Avaliação 5 **remarcada** — tempestade com rajadas de vento atingiu Maringá na madrugada de 02/11 (sem danos humanos; Defesa Civil Nacional mobilizada — [fonte: gov.br/MDR](https://www.gov.br/mdr/pt-br/noticias/governo-federal-mobilizado-para-ajudar-maringa)). Novas datas: **10, 11, 17 e 18/11** (ter/qua), semana de 23/11 preservada para provas → ver [calendário completo](../../evaluation/evaluation_05_calendar.md) (ordem das equipes definida por sorteio).
 - nov/2026 — Devolutivas da prova (issue por aluno) + notas da Avaliação 4 fechadas — pré-requisito p/ fechamento do semestre
 
-**Apresentações finais — CONFIRMADO ✅**
+**Apresentações finais — SORTEIO E BANCA REGISTRADOS ✅**
 - **01/12/2026 (ter)** — Banca de Apresentação — Avaliação 6 — **Turma A**, Auditório Dona Etelvina, Bloco 7, 19:00–22:00.
 - **02/12/2026 (qua)** — Banca de Apresentação — Avaliação 6 — **Turma B**, Auditório Dona Etelvina, Bloco 7, 19:00–22:00.
 
