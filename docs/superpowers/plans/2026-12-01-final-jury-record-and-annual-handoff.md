@@ -75,7 +75,7 @@ Não incluir o submódulo teacher nem fazer push.
 
 **Files:**
 - Modify: `data/2026/equipes/README.md`, `AGENTS.md`, `repos/README.md` e `repos/snapshots.json`
-- Modify: `README.md`, `CHANGELOG.md` e `RELEASE.md`
+- Modify: `README.md`, `correcao/README.md`, `CHANGELOG.md` e `RELEASE.md`
 - Create: `templates/annual_course_checklist.md`
 - Delete: `repos/.DS_Store` (ignorado)
 
@@ -94,13 +94,13 @@ Alterar a entrada do mobile em `snapshots.json` para `ok`, com os metadados capt
 
 - [ ] **Step 3: Regenerar e verificar o teacher**
 
-Run: `python3 data/2026/equipes/gerar_readme_correcao.py`, validar o JSON, conferir que o quadro mantém o mobile como acessível, executar `python3 -m unittest correcao/test_coletar.py -v`, validar links relativos e `git diff --check`.
+Run: `python3 data/2026/equipes/gerar_readme_correcao.py`, validar o JSON, conferir que o quadro mantém o mobile como acessível, executar `tmp/venv-suite/bin/python -m pytest correcao/test_coletar.py -q`, validar links relativos e `git diff --check`.
 Expected: regeneração não reverte a correção; testes OK; nenhum link quebrado real; nenhum arquivo de notas ou devolutiva alterado.
 
 - [ ] **Step 4: Commit, push e release privada**
 
 ```bash
-git add README.md CHANGELOG.md RELEASE.md templates/annual_course_checklist.md data/2026/equipes/README.md data/2026/equipes/AGENTS.md data/2026/equipes/repos/README.md data/2026/equipes/repos/snapshots.json
+git add README.md correcao/README.md CHANGELOG.md RELEASE.md templates/annual_course_checklist.md data/2026/equipes/README.md data/2026/equipes/AGENTS.md data/2026/equipes/repos/README.md data/2026/equipes/repos/snapshots.json
 git commit -m "docs: registrar banca final e preparar proximo ano"
 git push origin main
 git tag -a v1.16.0 -m "v1.16.0"
