@@ -35,7 +35,7 @@ perguntas**, estilo hackathon.
 
 ## Jurados
 
-Todos os seis integrantes são jurados:
+Todos os sete integrantes são jurados:
 
 - **Professor Satin** — jurado; docente.
 - **Professor Messias** — jurado; docente.
@@ -43,6 +43,7 @@ Todos os seis integrantes são jurados:
 - **Professor Cassiano** — jurado; docente.
 - **Bussola** — jurado convidado; antigo professor.
 - **Emanuel Gumiero** — jurado convidado; representante da Evoa Aceleradora.
+- **Vinicius Hauser** — jurado convidado; representante da Evoa Aceleradora.
 
 ## Sorteio das apresentações
 
@@ -112,5 +113,5 @@ operacional** entre 21:12 e 21:30, além da reserva fixa de 30 min até 22:00.
 
 ## Registros concluídos
 
-- [x] Composição registrada com seis jurados: quatro docentes e dois convidados.
+- [x] Composição registrada com sete jurados: quatro docentes e três convidados.
 - [x] Sorteio realizado e ordem das duas turmas preenchida nos slots.

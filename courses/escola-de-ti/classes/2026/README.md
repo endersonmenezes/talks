@@ -68,7 +68,7 @@ o script a partir de outro diretório. Use uma seed diferente para um novo sorte
 
 ## Resultado das bancas finais
 
-- [Composição dos seis jurados, seed e ordem completa das apresentações](final_jury_presentation.md)
+- [Composição dos sete jurados, seed e ordem completa das apresentações](final_jury_presentation.md)
 - Seed utilizada pelas duas turmas: `corinthians`.
 - O documento da Avaliação 6 preserva os horários, as trocas de 1 minuto e as reservas.
 
