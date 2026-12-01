@@ -11,7 +11,7 @@ tags:
   - resource/teaching
   - status/active
 created: 2026-09-07
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Turmas 2026
 
@@ -27,18 +27,22 @@ Espaço dedicado às turmas de 2026 da disciplina **Escola de TI** (Engenharia d
 ## Estrutura
 
 ```
-classes/2026/
-├── README.md
-├── class_a.md
-├── class_b.md
-├── final_jury_presentation_promotion.md
-├── teams.md
-└── src/
-    ├── final_jury_presentation_class_a.png
-    ├── final_jury_presentation_class_a.svg
-    ├── final_jury_presentation_class_b.png
-    ├── final_jury_presentation_class_b.svg
-    └── unicesumar_logo_dark.svg
+classes/
+├── sorteio.py
+├── tests/
+│   └── test_sorteio.py
+└── 2026/
+    ├── README.md
+    ├── class_a.md
+    ├── class_b.md
+    ├── final_jury_presentation_promotion.md
+    ├── teams.md
+    └── src/
+        ├── final_jury_presentation_class_a.png
+        ├── final_jury_presentation_class_a.svg
+        ├── final_jury_presentation_class_b.png
+        ├── final_jury_presentation_class_b.svg
+        └── unicesumar_logo_dark.svg
 ```
 
 Cada pasta/ano guarda o registro das equipes daquele período. Materiais das equipes (artefatos, relatórios de Clockify, apresentações) devem ser anexados à nota da respectiva turma ou da equipe.
@@ -46,6 +50,19 @@ Cada pasta/ano guarda o registro das equipes daquele período. Materiais das equ
 ## Diretório das equipes
 
 - [Resumo público das 15 equipes, propósitos e membros](teams.md)
+
+## Sorteio das apresentações
+
+O script [`sorteio.py`](../sorteio.py) lê as equipes de `2026/teams.md` e sorteia
+a ordem de cada turma separadamente. Para executar:
+
+```bash
+cd courses/escola-de-ti/classes
+python3 sorteio.py 2026 "banca-final"
+```
+
+O mesmo ano e a mesma seed sempre produzem a mesma ordem, inclusive ao executar
+o script a partir de outro diretório. Use uma seed diferente para um novo sorteio.
 
 ## Divulgação das bancas finais
 
