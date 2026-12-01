@@ -10,7 +10,7 @@ tags:
   - project/escola-de-ti
   - status/active
 created: 2026-11-03
-updated: 2026-11-18
+updated: 2026-12-01
 ---
 # Avaliação 5 — Calendário de Apresentações (remarcado)
 
@@ -34,7 +34,7 @@ Integração e do Desenvolvimento Regional.
 As apresentações foram reorganizadas para as **4 noites de aula restantes antes
 da semana de provas**: 10, 11, 17 e 18/11/2026 (ter, qua, ter, qua). A semana
 de **23/11 permanece intocada** (provas da turma), e a banca da
-[Avaliação 6](evaluation_06_jury_presentation.md) segue confirmada para
+[Avaliação 6](../classes/2026/final_jury_presentation.md) segue confirmada para
 01–02/12 no Auditório Dona Etelvina.
 
 ## 📋 Regras dos slots

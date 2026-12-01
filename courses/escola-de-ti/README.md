@@ -38,7 +38,7 @@ Simula o dia a dia de trabalho e a organização de um projeto de software, dese
 | [`evaluation/evaluation_04_practical_exam.md`](evaluation/evaluation_04_practical_exam.md) | 📊 **Avaliação 4** — Prova Prática (3 carreiras: SDD, Debugging, CRUD com juiz de testes) |
 | [`evaluation/evaluation_05_presentation.md`](evaluation/evaluation_05_presentation.md) | 📊 **Avaliação 5** — Apresentação com o professor (60% grupo / 40% direcionadas) |
 | [`evaluation/question_bank_evaluation_05.md`](evaluation/question_bank_evaluation_05.md) | ❓ **Banco de questões de exemplo** (estudo para a Avaliação 5) |
-| [`evaluation/evaluation_06_jury_presentation.md`](evaluation/evaluation_06_jury_presentation.md) | 📊 **Avaliação 6** — Banca de Apresentação (auditório Dona Etelvina, com jurados) |
+| [`evaluation/evaluation_06_jury_presentation.md`](evaluation/evaluation_06_jury_presentation.md) | 📊 **Avaliação 6** — regras gerais, critérios e links para as bancas de cada ano |
 | [`evaluation/jury_scorecard.md`](evaluation/jury_scorecard.md) | 🏆 **Ficha dos jurados** (estilo hackathon) |
 | [`evaluation/templates/jury_presentation_template.md`](evaluation/templates/jury_presentation_template.md) | 🧩 **Modelo anual da banca** — jurados, sorteio, horários e fechamento |
 | [`evaluation/individual_recovery_2026.md`](evaluation/individual_recovery_2026.md) | 🧭 **Recuperação individual** — prova prática de 7 dias + entrevista presencial (50% cada) |
@@ -83,6 +83,7 @@ classes/                           ← registros anuais e sorteio reprodutível
 ├── sorteio.py                     ← CLI com seed, separada por turma
 └── 2026/
     ├── teams.md                   ← propósitos e membros das 15 equipes
+    ├── final_jury_presentation.md ← jurados, sorteio e calendário de 2026
     ├── class_a.md                 ← 8 equipes da Turma A
     └── class_b.md                 ← 7 equipes da Turma B
 ```

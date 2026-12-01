@@ -36,6 +36,7 @@ classes/
     ├── README.md
     ├── class_a.md
     ├── class_b.md
+    ├── final_jury_presentation.md
     ├── final_jury_presentation_promotion.md
     ├── teams.md
     └── src/
@@ -67,7 +68,7 @@ o script a partir de outro diretório. Use uma seed diferente para um novo sorte
 
 ## Resultado das bancas finais
 
-- [Composição dos seis jurados, seed e ordem completa das apresentações](../../evaluation/evaluation_06_jury_presentation.md)
+- [Composição dos seis jurados, seed e ordem completa das apresentações](final_jury_presentation.md)
 - Seed utilizada pelas duas turmas: `corinthians`.
 - O documento da Avaliação 6 preserva os horários, as trocas de 1 minuto e as reservas.
 
@@ -102,8 +103,10 @@ perguntas, com datas, equipes e horários definidos no calendário.
 - **01/12/2026 (ter)** — Banca de Apresentação — Avaliação 6 — **Turma A**, Auditório Dona Etelvina, Bloco 7, 19:00–22:00.
 - **02/12/2026 (qua)** — Banca de Apresentação — Avaliação 6 — **Turma B**, Auditório Dona Etelvina, Bloco 7, 19:00–22:00.
 
-> Reserva do auditório e divisão por dia **confirmadas**. Apresentações das
-> 19:00 às 21:30; reserva fixa das 21:30 às 22:00. Cada noite usa blocos iguais
-> por equipe, detalhados no [calendário da Avaliação 6](../../evaluation/evaluation_06_jury_presentation.md).
+> Reserva do auditório e divisão por dia **confirmadas**. Na Turma A, as
+> apresentações terminam às 21:31, com reserva das 21:31 às 22:00. Na Turma B,
+> terminam às 21:12, com folga até a reserva das 21:30 às 22:00. Cada noite usa
+> blocos iguais por equipe, detalhados no
+> [calendário da Avaliação 6](final_jury_presentation.md).
 
 Ausências: enderson.candido@unicesumar.edu.br

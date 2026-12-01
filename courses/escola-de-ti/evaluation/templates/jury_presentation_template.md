@@ -9,8 +9,9 @@ updated: 2026-12-01
 ---
 # Avaliação — Banca de Apresentação {{YEAR}}
 
-> Modelo público. Ao copiar para o documento do ano, substituir todos os campos
-> `{{...}}`, revisar os tempos e remover esta orientação.
+> Modelo público. Copiar para `classes/<ano>/final_jury_presentation.md`,
+> substituir todos os campos `{{...}}`, revisar os tempos e remover esta
+> orientação. Vincular o resultado em `evaluation_06_jury_presentation.md`.
 
 ## Informações gerais
 
@@ -27,7 +28,7 @@ Todos os integrantes abaixo são jurados. Indicar se são docentes ou convidados
 - {{JUROR_NAME}} — {{JUROR_ORIGIN}}.
 
 Cada jurado avalia independentemente com a
-[ficha padronizada](../jury_scorecard.md). Registrar também a regra de
+[ficha padronizada]({{SCORECARD_LINK}}). Registrar também a regra de
 consolidação e mediação de divergências: {{GRADE_CONSOLIDATION_RULE}}.
 
 ## Formato e tempo

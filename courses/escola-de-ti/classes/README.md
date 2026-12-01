@@ -37,12 +37,21 @@ público das equipes. O script [`sorteio.py`](sorteio.py) fica na raiz de
    python3 sorteio.py <ano> "<seed escolhida ao vivo>"
    ```
 
-4. Guardar no documento da avaliação o ano, a seed exata e a ordem impressa.
-   Para a banca final, copiar
-   `evaluation/templates/jury_presentation_template.md` e preencher seus campos.
+4. Guardar no documento anual o ano, a seed exata e a ordem impressa. Para a
+   banca final, copiar `evaluation/templates/jury_presentation_template.md` para
+   `classes/<ano>/final_jury_presentation.md`, preencher seus campos e ligar o
+   resultado na seção “Edições” da Avaliação 6.
 5. Executar `python3 -m unittest discover -s courses/escola-de-ti/classes/tests -v`
    a partir da raiz do repositório antes de publicar alterações no script ou na
    fonte de equipes usada pelos testes.
+
+## Encerrar o ano
+
+- [ ] Confirmar que a seed e a ordem utilizadas estão no documento anual.
+- [ ] Conferir jurados, fichas, ocorrências e consolidação pelo template da banca.
+- [ ] Encaminhar notas somente ao teacher privado e revisar os links públicos.
+- [ ] Preservar o documento do ano como histórico e preparar a próxima pasta sem
+      reescrever as regras gerais da avaliação.
 
 ## Estrutura
 
@@ -56,6 +65,7 @@ classes/
     ├── README.md
     ├── class_a.md
     ├── class_b.md
+    ├── final_jury_presentation.md
     ├── teams.md
     └── src/
 ```

@@ -35,5 +35,5 @@ Entrega de artefatos: **[issue #3](https://github.com/endersonmenezes/talks/issu
 > ([fonte: gov.br/MDR](https://www.gov.br/mdr/pt-br/noticias/governo-federal-mobilizado-para-ajudar-maringa));
 > a ordem está no [calendário](../../evaluation/evaluation_05_calendar.md).
 > A banca da Avaliação 6 ocorre em 02/12, com
-> [jurados, seed e ordem registrados](../../evaluation/evaluation_06_jury_presentation.md).
+> [jurados, seed e ordem registrados](final_jury_presentation.md).
 > O [resumo público das equipes](teams.md) reúne propósitos e membros.
