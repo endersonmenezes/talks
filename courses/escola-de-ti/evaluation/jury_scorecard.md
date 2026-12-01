@@ -10,7 +10,7 @@ tags:
   - project/escola-de-ti
   - status/active
 created: 2026-09-07
-updated: 2026-09-08
+updated: 2026-11-30
 ---
 # 🏆 Ficha de Avaliação dos Jurados — Banca de Apresentação
 
@@ -38,8 +38,13 @@ Escala: **0** = ausente · **1** = fraco · **2** = regular · **3** = bom · **
 
 ## Conversão em nota
 
-Cada critério vale de 0 a 5. Nota final da equipe = **soma dos seis critérios × 3,33**
-(arredonda-se para o inteiro mais próximo), equivalente à base 0–100 da disciplina:
+Cada critério vale de 0 a 5. Para converter as marcações à base 0–100, aplique
+os multiplicadores correspondentes aos pesos:
+
+**Nota do jurado = (Problema × 4) + (Solução × 5) + (Demo × 4) + (Pitch × 3) + (Processo × 2) + (Respostas × 2).**
+
+Se todos os seis critérios receberem 5, a nota será **100**. Os pesos por
+critério são:
 
 | Critério | Peso na nota |
 | --- | --- |
