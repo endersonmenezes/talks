@@ -50,7 +50,7 @@ rastreabilidade**. Regras:
 
 1. **Nota da prova: 0–100**, soma dos critérios da carreira escolhida. A prova
    **contabiliza na montagem da nota total** da disciplina, junto às demais avaliações
-   (peso global a definir antes do fechamento da disciplina).
+   (A4, A5 e A6 têm igual peso na média final da disciplina).
 2. **Pontuação proporcional**: em critérios baseados em testes ou em erros corrigidos,
    a nota do critério = `(itens atingidos / itens totais) × pontos do critério`.
 3. **Critérios objetivos**: não há nota subjetiva. Dúvida de correção é resolvida
@@ -214,4 +214,5 @@ só para mostrar a dinâmica de cada carreira:
 ## ⚖️ Peso na Nota Total
 
 A prova vale **0–100** e contabiliza na montagem da nota total com as demais
-avaliações da disciplina. **Peso global: a definir antes do fechamento da disciplina.**
+avaliações da disciplina. **Composição final:** A4, A5 e A6 têm igual peso na
+média aritmética, calculada como `(A4 + A5 + A6) ÷ 3`.

@@ -92,4 +92,4 @@ classes/                           ← registros anuais e sorteio reprodutível
 
 **Para agents:** o material é 100% Markdown + exemplos de código executáveis. Os arquivos de avaliação (`evaluation_0X`) são a fonte da verdade sobre notas e regras; os exemplos em `practical_exam/examples/` ilustram o formato e **não refletem os problemas reais da prova** — as provas reais são publicadas como `exams/<ano>/<track>/` no submódulo `exam-escola-ti` **apenas no dia da prova**.
 
-> ⚖️ Pesos e composição da nota final: **a definir antes do fechamento da disciplina**.
+> ⚖️ **Composição final:** A4, A5 e A6 têm igual peso na média aritmética da disciplina. A edição 2026 foi encerrada com as três avaliações consolidadas.

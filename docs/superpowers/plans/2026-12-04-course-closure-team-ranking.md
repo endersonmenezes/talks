@@ -34,7 +34,7 @@
 - Create: `courses/escola-de-ti/classes/2026/src/team_ranking.svg`
 - Create: `courses/escola-de-ti/classes/2026/src/team_ranking.png`
 - Modify: `classes/2026/README.md`, `class_a.md`, `class_b.md`, `teams.md`, `final_jury_presentation.md`
-- Modify: `classes/README.md` e `courses/escola-de-ti/README.md` para navegação/encerramento
+- Modify: `classes/README.md`, `courses/escola-de-ti/README.md` e `evaluation/evaluation_04_practical_exam.md` para navegação/encerramento
 - Commit: spec e plano em `docs/superpowers/`
 
 **Interfaces:**
