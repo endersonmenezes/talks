@@ -11,7 +11,7 @@ tags:
   - resource/teaching
   - status/active
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 # Turmas por ano
 
@@ -21,7 +21,7 @@ público das equipes. O script [`sorteio.py`](sorteio.py) fica na raiz de
 
 ## Anos
 
-- [2026](2026/README.md) — 2 turmas, 15 equipes e banca final registrada.
+- [2026](2026/README.md) — edição encerrada: 2 turmas, 15 equipes, banca final e [ranking das equipes](2026/team_ranking.md).
 
 ## Preparar um novo ano
 

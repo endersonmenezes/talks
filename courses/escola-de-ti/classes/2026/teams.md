@@ -1,7 +1,7 @@
 ---
 title: "Escola de TI — Teams 2026"
 type: index
-status: active
+status: completed
 area: career
 project: escola-de-ti
 tags:
@@ -9,9 +9,9 @@ tags:
   - area/career
   - project/escola-de-ti
   - resource/teaching
-  - status/active
+  - status/completed
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-04
 ---
 # Equipes 2026
 

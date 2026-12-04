@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1800" viewBox="0 0 1600 1800" role="img" aria-labelledby="title desc">
+  <title id="title">Ranking final das equipes — Escola de TI 2026</title>
+  <desc id="desc">Classificação das quinze equipes pela nota final da banca, com Hospetse em primeiro, Jaguara em segundo e Ergane em terceiro.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111F"/>
+      <stop offset="0.55" stop-color="#0D1830"/>
+      <stop offset="1" stop-color="#16132F"/>
+    </linearGradient>
+    <linearGradient id="titleGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#A5F3FC"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F1F5F9"/>
+      <stop offset="1" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FDBA74"/>
+      <stop offset="1" stop-color="#C2410C"/>
+    </linearGradient>
+    <linearGradient id="cyanBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="violetBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <style>
+      text { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .eyebrow { fill: #67E8F9; font-size: 20px; font-weight: 700; letter-spacing: 4px; }
+      .headline { fill: url(#titleGradient); font-size: 70px; font-weight: 850; letter-spacing: -2px; }
+      .subtitle { fill: #94A3B8; font-size: 23px; font-weight: 500; letter-spacing: 2px; }
+      .year { fill: #F8FAFC; font-size: 32px; font-weight: 800; letter-spacing: 2px; }
+      .card-rank { font-size: 22px; font-weight: 800; letter-spacing: 2px; }
+      .card-team { fill: #F8FAFC; font-size: 34px; font-weight: 800; }
+      .card-class { fill: #94A3B8; font-size: 17px; font-weight: 700; letter-spacing: 2px; }
+      .card-grade { fill: #F8FAFC; font-size: 64px; font-weight: 850; letter-spacing: -2px; }
+      .section { fill: #CBD5E1; font-size: 19px; font-weight: 700; letter-spacing: 3px; }
+      .rank { fill: #64748B; font-size: 25px; font-weight: 750; }
+      .team { fill: #E2E8F0; font-size: 25px; font-weight: 650; }
+      .class { font-size: 16px; font-weight: 800; text-anchor: middle; }
+      .grade { fill: #F8FAFC; font-size: 29px; font-weight: 800; text-anchor: end; }
+      .foot { fill: #64748B; font-size: 18px; font-weight: 500; letter-spacing: 1px; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1800" fill="url(#bg)"/>
+  <circle cx="1450" cy="80" r="260" fill="#22D3EE" opacity="0.08" filter="url(#glow)"/>
+  <circle cx="100" cy="1680" r="300" fill="#8B5CF6" opacity="0.08" filter="url(#glow)"/>
+  <path d="M0 260H1600 M0 580H1600" stroke="#334155" stroke-opacity="0.22"/>
+  <path d="M100 244H1500" stroke="#475569" stroke-opacity="0.65"/>
+
+  <text x="100" y="88" class="eyebrow">ESCOLA DE TI  •  ENGENHARIA DE SOFTWARE</text>
+  <text x="96" y="176" class="headline">RANKING FINAL</text>
+  <text x="102" y="220" class="subtitle">BANCA DE APRESENTAÇÃO  ·  AVALIAÇÃO 06</text>
+  <rect x="1325" y="98" width="175" height="72" rx="36" fill="#172554" stroke="#38BDF8" stroke-opacity="0.55"/>
+  <text x="1412" y="145" class="year" text-anchor="middle">2026</text>
+
+  <g class="rank-row" data-team="Jaguara" data-grade="92.5">
+    <rect x="100" y="320" width="400" height="225" rx="26" fill="#111E33" stroke="#94A3B8" stroke-opacity="0.38"/>
+    <rect x="100" y="320" width="400" height="5" rx="3" fill="url(#silver)"/>
+    <circle cx="152" cy="374" r="25" fill="url(#silver)"/>
+    <text x="152" y="382" fill="#0F172A" font-size="23" font-weight="850" text-anchor="middle">2</text>
+    <text x="195" y="382" class="card-rank" fill="#CBD5E1">SEGUNDO LUGAR</text>
+    <text x="140" y="433" class="card-team">Jaguara</text>
+    <text x="140" y="468" class="card-class">TURMA B</text>
+    <text x="455" y="505" class="card-grade" text-anchor="end">92,5</text>
+  </g>
+
+  <g class="rank-row" data-team="Hospetse" data-grade="93.0">
+    <rect x="550" y="285" width="400" height="260" rx="30" fill="#1B2135" stroke="url(#gold)" stroke-width="2"/>
+    <rect x="550" y="285" width="400" height="6" rx="3" fill="url(#gold)"/>
+    <circle cx="602" cy="344" r="29" fill="url(#gold)"/>
+    <text x="602" y="353" fill="#451A03" font-size="26" font-weight="900" text-anchor="middle">1</text>
+    <text x="650" y="352" class="card-rank" fill="#FDE68A">PRIMEIRO LUGAR</text>
+    <text x="590" y="410" class="card-team">Hospetse</text>
+    <text x="590" y="447" class="card-class">TURMA B</text>
+    <text x="905" y="505" class="card-grade" text-anchor="end">93,0</text>
+  </g>
+
+  <g class="rank-row" data-team="Ergane" data-grade="83.3">
+    <rect x="1000" y="320" width="400" height="225" rx="26" fill="#1E1B2D" stroke="#FB923C" stroke-opacity="0.38"/>
+    <rect x="1000" y="320" width="400" height="5" rx="3" fill="url(#bronze)"/>
+    <circle cx="1052" cy="374" r="25" fill="url(#bronze)"/>
+    <text x="1052" y="382" fill="#431407" font-size="23" font-weight="850" text-anchor="middle">3</text>
+    <text x="1095" y="382" class="card-rank" fill="#FDBA74">TERCEIRO LUGAR</text>
+    <text x="1040" y="433" class="card-team">Ergane</text>
+    <text x="1040" y="468" class="card-class">TURMA A</text>
+    <text x="1355" y="505" class="card-grade" text-anchor="end">83,3</text>
+  </g>
+
+  <text x="100" y="608" class="section">CLASSIFICAÇÃO GERAL</text>
+  <text x="1498" y="608" class="section" text-anchor="end">NOTA A6</text>
+
+  <g class="rank-row" data-team="SAUF-BR" data-grade="82.2">
+    <rect x="100" y="640" width="1400" height="66" rx="16" fill="#111C30"/>
+    <text x="145" y="683" class="rank">04</text><text x="230" y="683" class="team">SAUF-BR</text>
+    <rect x="822" y="659" width="42" height="28" rx="14" fill="#164E63"/><text x="843" y="679" class="class" fill="#67E8F9">A</text>
+    <rect x="950" y="666" width="330" height="12" rx="6" fill="#243248"/><rect x="950" y="666" width="271.3" height="12" rx="6" fill="url(#cyanBar)"/>
+    <text x="1455" y="684" class="grade">82,2</text>
+  </g>
+  <g class="rank-row" data-team="LhamaLog" data-grade="80.4">
+    <rect x="100" y="724" width="1400" height="66" rx="16" fill="#111C30"/>
+    <text x="145" y="767" class="rank">05</text><text x="230" y="767" class="team">LhamaLog</text>
+    <rect x="822" y="743" width="42" height="28" rx="14" fill="#3B2E63"/><text x="843" y="763" class="class" fill="#C4B5FD">B</text>
+    <rect x="950" y="750" width="330" height="12" rx="6" fill="#243248"/><rect x="950" y="750" width="265.3" height="12" rx="6" fill="url(#violetBar)"/>
+    <text x="1455" y="768" class="grade">80,4</text>
+  </g>
+  <g class="rank-row" data-team="CromoCard" data-grade="79.0">
+    <rect x="100" y="808" width="1400" height="66" rx="16" fill="#111C30"/>
+    <text x="145" y="851" class="rank">06</text><text x="230" y="851" class="team">CromoCard</text>
+    <rect x="822" y="827" width="42" height="28" rx="14" fill="#3B2E63"/><text x="843" y="847" class="class" fill="#C4B5FD">B</text>
+    <rect x="950" y="834" width="330" height="12" rx="6" fill="#243248"/><rect x="950" y="834" width="260.7" height="12" rx="6" fill="url(#violetBar)"/>
+    <text x="1455" y="852" class="grade">79,0</text>
+  </g>
+  <g class="rank-row" data-team="Synapse" data-grade="78.8">
+    <rect x="100" y="892" width="1400" height="66" rx="16" fill="#111C30"/>
+    <text x="145" y="935" class="rank">07</text><text x="230" y="935" class="team">Synapse</text>
+    <rect x="822" y="911" width="42" height="28" rx="14" fill="#164E63"/><text x="843" y="931" class="class" fill="#67E8F9">A</text>
+    <rect x="950" y="918" width="330" height="12" rx="6" fill="#243248"/><rect x="950" y="918" width="260.0" height="12" rx="6" fill="url(#cyanBar)"/>
+    <text x="1455" y="936" class="grade">78,8</text>
+  </g>
+  <g class="rank-row" data-team="Vitryne" data-grade="78.2">
+    <rect x="100" y="976" width="1400" height="66" rx="16" fill="#111C30"/>
+    <text x="145" y="1019" class="rank">08</text><text x="230" y="1019" class="team">Vitryne</text>
+    <rect x="822" y="995" width="42" height="28" rx="14" fill="#164E63"/><text x="843" y="1015" class="class" fill="#67E8F9">A</text>
+    <rect x="950" y="1002" width="330" height="12" rx="6" fill="#243248"/><rect x="950" y="1002" width="258.1" height="12" rx="6" fill="url(#cyanBar)"/>
+    <text x="1455" y="1020" class="grade">78,2</text>
+  </g>
+  <g class="rank-row" data-team="Nexus Athlete" data-grade="77.0">
+    <rect x="100" y="1060" width="1400" height="66" rx="16" fill="#111C30"/>
+    <text x="145" y="1103" class="rank">09</text><text x="230" y="1103" class="team">Nexus Athlete</text>
+    <rect x="822" y="1079" width="42" height="28" rx="14" fill="#164E63"/><text x="843" y="1099" class="class" fill="#67E8F9">A</text>
+    <rect x="950" y="1086" width="330" height="12" rx="6" fill="#243248"/><rect x="950" y="1086" width="254.1" height="12" rx="6" fill="url(#cyanBar)"/>
+    <text x="1455" y="1104" class="grade">77,0</text>
+  </g>
+  <g class="rank-row" data-team="Anjo Nexus" data-grade="75.2">
+    <rect x="100" y="1144" width="1400" height="66" rx="16" fill="#111C30"/>
+    <text x="145" y="1187" class="rank">10</text><text x="230" y="1187" class="team">Anjo Nexus</text>
+    <rect x="822" y="1163" width="42" height="28" rx="14" fill="#164E63"/><text x="843" y="1183" class="class" fill="#67E8F9">A</text>
+    <rect x="950" y="1170" width="330" height="12" rx="6" fill="#243248"/><rect x="950" y="1170" width="248.2" height="12" rx="6" fill="url(#cyanBar)"/>
+    <text x="1455" y="1188" class="grade">75,2</text>
+  </g>
+  <g class="rank-row" data-team="Limio" data-grade="72.8">
+    <rect x="100" y="1228" width="1400" height="66" rx="16" fill="#111C30"/>
+    <text x="145" y="1271" class="rank">11</text><text x="230" y="1271" class="team">Limio</text>
+    <rect x="822" y="1247" width="42" height="28" rx="14" fill="#164E63"/><text x="843" y="1267" class="class" fill="#67E8F9">A</text>
+    <rect x="950" y="1254" width="330" height="12" rx="6" fill="#243248"/><rect x="950" y="1254" width="240.2" height="12" rx="6" fill="url(#cyanBar)"/>
+    <text x="1455" y="1272" class="grade">72,8</text>
+  </g>
+  <g class="rank-row" data-team="Busca Peça" data-grade="68.6">
+    <rect x="100" y="1312" width="1400" height="66" rx="16" fill="#111C30"/>
+    <text x="145" y="1355" class="rank">12</text><text x="230" y="1355" class="team">Busca Peça</text>
+    <rect x="822" y="1331" width="42" height="28" rx="14" fill="#3B2E63"/><text x="843" y="1351" class="class" fill="#C4B5FD">B</text>
+    <rect x="950" y="1338" width="330" height="12" rx="6" fill="#243248"/><rect x="950" y="1338" width="226.4" height="12" rx="6" fill="url(#violetBar)"/>
+    <text x="1455" y="1356" class="grade">68,6</text>
+  </g>
+  <g class="rank-row" data-team="Staggy" data-grade="64.7">
+    <rect x="100" y="1396" width="1400" height="66" rx="16" fill="#111C30"/>
+    <text x="145" y="1439" class="rank">13</text><text x="230" y="1439" class="team">Staggy</text>
+    <rect x="822" y="1415" width="42" height="28" rx="14" fill="#164E63"/><text x="843" y="1435" class="class" fill="#67E8F9">A</text>
+    <rect x="950" y="1422" width="330" height="12" rx="6" fill="#243248"/><rect x="950" y="1422" width="213.5" height="12" rx="6" fill="url(#cyanBar)"/>
+    <text x="1455" y="1440" class="grade">64,7</text>
+  </g>
+  <g class="rank-row" data-team="Steely" data-grade="57.8">
+    <rect x="100" y="1480" width="1400" height="66" rx="16" fill="#111C30"/>
+    <text x="145" y="1523" class="rank">14</text><text x="230" y="1523" class="team">Steely</text>
+    <rect x="822" y="1499" width="42" height="28" rx="14" fill="#3B2E63"/><text x="843" y="1519" class="class" fill="#C4B5FD">B</text>
+    <rect x="950" y="1506" width="330" height="12" rx="6" fill="#243248"/><rect x="950" y="1506" width="190.7" height="12" rx="6" fill="url(#violetBar)"/>
+    <text x="1455" y="1524" class="grade">57,8</text>
+  </g>
+  <g class="rank-row" data-team="MindLiner" data-grade="47.0">
+    <rect x="100" y="1564" width="1400" height="66" rx="16" fill="#111C30"/>
+    <text x="145" y="1607" class="rank">15</text><text x="230" y="1607" class="team">MindLiner</text>
+    <rect x="822" y="1583" width="42" height="28" rx="14" fill="#3B2E63"/><text x="843" y="1603" class="class" fill="#C4B5FD">B</text>
+    <rect x="950" y="1590" width="330" height="12" rx="6" fill="#243248"/><rect x="950" y="1590" width="155.1" height="12" rx="6" fill="url(#violetBar)"/>
+    <text x="1455" y="1608" class="grade">47,0</text>
+  </g>
+
+  <path d="M100 1692H1500" stroke="#475569" stroke-opacity="0.55"/>
+  <text x="100" y="1740" class="foot">NOTA FINAL DA BANCA (A6)  •  COBERTURA ACEITA</text>
+  <text x="1500" y="1740" class="foot" text-anchor="end">15 EQUIPES  ·  UNICESUMAR</text>
+</svg>

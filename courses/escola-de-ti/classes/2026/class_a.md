@@ -1,7 +1,7 @@
 ---
 title: Escola de TI — Class A (2026)
 type: note
-status: active
+status: completed
 area: career
 project: escola-de-ti
 tags:
@@ -9,9 +9,9 @@ tags:
   - area/career
   - project/escola-de-ti
   - resource/teaching
-  - status/active
+  - status/completed
 created: 2026-09-07
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 # Turma A — 2026
 
@@ -35,6 +35,6 @@ Entrega de artefatos: **[issue #3](https://github.com/endersonmenezes/talks/issu
 > 10–18/11 após a tempestade de 02/11 em Maringá
 > ([fonte: gov.br/MDR](https://www.gov.br/mdr/pt-br/noticias/governo-federal-mobilizado-para-ajudar-maringa));
 > a ordem está no [calendário](../../evaluation/evaluation_05_calendar.md).
-> A banca da Avaliação 6 ocorre em 01/12, com
+> A banca da Avaliação 6 ocorreu em 01/12, com
 > [jurados, seed e ordem registrados](final_jury_presentation.md).
 > O [resumo público das equipes](teams.md) reúne propósitos e membros.

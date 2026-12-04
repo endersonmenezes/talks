@@ -1,7 +1,7 @@
 ---
 title: "Escola de TI — Final Jury Presentation 2026"
 type: event
-status: active
+status: completed
 area: career
 project: escola-de-ti
 tags:
@@ -9,9 +9,9 @@ tags:
   - area/career
   - project/escola-de-ti
   - resource/teaching
-  - status/active
+  - status/completed
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 # Banca final de 2026
 

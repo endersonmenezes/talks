@@ -11,14 +11,14 @@ tags:
   - resource/teaching
   - status/active
 created: 2026-09-07
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 # Escola de TI
 
 Disciplina do curso de **Engenharia de Software** da **UniCesumar**, lecionada em 2026.
 Simula o dia a dia de trabalho e a organização de um projeto de software, desenvolvido **em equipes**.
 
-**Turmas em 2026:** 2 turmas.
+**Turmas em 2026:** 2 turmas — edição encerrada, com avaliações e banca concluídas.
 
 ## 🎯 Filosofia da Disciplina
 
@@ -45,7 +45,8 @@ Simula o dia a dia de trabalho e a organização de um projeto de software, dese
 | [`evaluation/exam-escola-ti/`](evaluation/exam-escola-ti/) | 🧪 **Sistema de provas** (submódulo público) — template único + pastas de ano `exams/<ano>/<track>/` via issueops |
 | [`evaluation/teacher-escola-ti/`](evaluation/teacher-escola-ti/) | 🔒 **Material do docente** (submódulo privado) — decisões, riscos, roteiros, **suítes escondidas** (`suites/<ano>/<track>/`) e guia de correção |
 | [`classes/README.md`](classes/README.md) | 🗂️ **Guia anual** — estrutura das turmas e sorteio reprodutível |
-| [`classes/2026/README.md`](classes/2026/README.md) | 🏫 **Turmas 2026** — registro das equipes por turma (A: 8 equipes, B: 7 equipes) |
+| [`classes/2026/README.md`](classes/2026/README.md) | 🏫 **Turmas 2026 — edição encerrada** — 2 turmas, 15 equipes, banca e fechamento |
+| [`classes/2026/team_ranking.md`](classes/2026/team_ranking.md) | 🏆 **Ranking das equipes** — classificação visual pela nota final da banca (A6) |
 
 ## 🗺️ Mapa de Navegação
 
@@ -84,6 +85,7 @@ classes/                           ← registros anuais e sorteio reprodutível
 └── 2026/
     ├── teams.md                   ← propósitos e membros das 15 equipes
     ├── final_jury_presentation.md ← jurados, sorteio e calendário de 2026
+    ├── team_ranking.md            ← ranking final das equipes pela A6
     ├── class_a.md                 ← 8 equipes da Turma A
     └── class_b.md                 ← 7 equipes da Turma B
 ```
