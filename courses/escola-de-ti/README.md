@@ -41,7 +41,7 @@ Simula o dia a dia de trabalho e a organização de um projeto de software, dese
 | [`evaluation/evaluation_06_jury_presentation.md`](evaluation/evaluation_06_jury_presentation.md) | 📊 **Avaliação 6** — regras gerais, critérios e links para as bancas de cada ano |
 | [`evaluation/jury_scorecard.md`](evaluation/jury_scorecard.md) | 🏆 **Ficha dos jurados** (estilo hackathon) |
 | [`evaluation/templates/jury_presentation_template.md`](evaluation/templates/jury_presentation_template.md) | 🧩 **Modelo anual da banca** — jurados, sorteio, horários e fechamento |
-| [`evaluation/individual_recovery_2026.md`](evaluation/individual_recovery_2026.md) | 🧭 **Recuperação individual** — prova prática de 7 dias + entrevista presencial (50% cada) |
+| [`classes/2026/individual_recovery.md`](classes/2026/individual_recovery.md) | 🧭 **Recuperação individual** — prova prática de 7 dias + entrevista presencial (50% cada) |
 | [`evaluation/exam-escola-ti/`](evaluation/exam-escola-ti/) | 🧪 **Sistema de provas** (submódulo público) — template único + pastas de ano `exams/<ano>/<track>/` via issueops |
 | [`evaluation/teacher-escola-ti/`](evaluation/teacher-escola-ti/) | 🔒 **Material do docente** (submódulo privado) — decisões, riscos, roteiros, **suítes escondidas** (`suites/<ano>/<track>/`) e guia de correção |
 | [`classes/README.md`](classes/README.md) | 🗂️ **Guia anual** — estrutura das turmas e sorteio reprodutível |

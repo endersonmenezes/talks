@@ -29,7 +29,9 @@ público das equipes. O script [`sorteio.py`](sorteio.py) fica na raiz de
    deve ter um título `### Nome da Equipe`. Manter nesse arquivo somente dados
    públicos, como propósito, membros e contas do GitHub já autorizadas.
 2. Criar `<ano>/README.md` e os registros das turmas, seguindo a estrutura de
-   2026 e adaptando datas, quantidades e links.
+   2026 e adaptando datas, quantidades e links. Copiar também
+   `evaluation_05_calendar.md` e `individual_recovery.md` para a pasta do ano quando
+   essas atividades existirem, atualizando datas, equipes, track e links.
 3. Testar a leitura e realizar o sorteio:
 
    ```bash
@@ -65,7 +67,10 @@ classes/
     ├── README.md
     ├── class_a.md
     ├── class_b.md
+    ├── evaluation_05_calendar.md
     ├── final_jury_presentation.md
+    ├── individual_recovery.md
+    ├── team_ranking.md
     ├── teams.md
     └── src/
 ```

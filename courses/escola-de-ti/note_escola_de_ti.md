@@ -10,13 +10,13 @@ tags:
   - project/escola-de-ti
   - status/active
 created: 2026-09-07
-updated: 2026-10-06
+updated: 2026-12-04
 ---
 # Escola de TI — Visão Geral
 
 ## Contexto
 
-Disciplina do curso de **Engenharia de Software** da **UniCesumar**, em 2026 (2 turmas).
+Disciplina do curso de **Engenharia de Software** da **UniCesumar**, organizada em edições anuais documentadas na pasta `classes/`.
 O objetivo é simular o **dia a dia de trabalho** e a **organização de um projeto** de software,
 com trabalho **em equipes**, do planejamento até a entrega de código.
 

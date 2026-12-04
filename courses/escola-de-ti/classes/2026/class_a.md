@@ -34,7 +34,7 @@ Entrega de artefatos: **[issue #3](https://github.com/endersonmenezes/talks/issu
 > **8/8 equipes entregaram**. As apresentações da Avaliação 5 ocorreram de
 > 10–18/11 após a tempestade de 02/11 em Maringá
 > ([fonte: gov.br/MDR](https://www.gov.br/mdr/pt-br/noticias/governo-federal-mobilizado-para-ajudar-maringa));
-> a ordem está no [calendário](../../evaluation/evaluation_05_calendar.md).
+> a ordem está no [calendário](evaluation_05_calendar.md).
 > A banca da Avaliação 6 ocorreu em 01/12, com
 > [jurados, seed e ordem registrados](final_jury_presentation.md).
 > O [resumo público das equipes](teams.md) reúne propósitos e membros.

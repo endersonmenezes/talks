@@ -1,21 +1,21 @@
 ---
 title: "Evaluation 05 — Calendário de Apresentações (remarcado)"
 type: evaluation
-status: active
+status: completed
 area: career
 project: escola-de-ti
 tags:
   - kind/evaluation
   - area/career
   - project/escola-de-ti
-  - status/active
+  - status/completed
 created: 2026-11-03
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 # Avaliação 5 — Calendário de Apresentações (remarcado)
 
 Calendário oficial dos slots de apresentação da
-[Avaliação 5 — Apresentação (equipe + professor)](evaluation_05_presentation.md),
+[Avaliação 5 — Apresentação (equipe + professor)](../../evaluation/evaluation_05_presentation.md),
 após remarcação por calamidade meteorológica. A ordem foi registrada nos
 comentários oficiais do sorteio: [Turma A](https://github.com/endersonmenezes/talks/issues/3#issuecomment-6780760056)
 e [Turma B](https://github.com/endersonmenezes/talks/issues/3#issuecomment-6783017438).
@@ -34,7 +34,7 @@ Integração e do Desenvolvimento Regional.
 As apresentações foram reorganizadas para as **4 noites de aula restantes antes
 da semana de provas**: 10, 11, 17 e 18/11/2026 (ter, qua, ter, qua). A semana
 de **23/11 permanece intocada** (provas da turma), e a banca da
-[Avaliação 6](../classes/2026/final_jury_presentation.md) segue confirmada para
+[Avaliação 6](final_jury_presentation.md) segue confirmada para
 01–02/12 no Auditório Dona Etelvina.
 
 ## 📋 Regras dos slots
@@ -85,5 +85,5 @@ de **23/11 permanece intocada** (provas da turma), e a banca da
 ## ✅ Pendências
 
 - [x] Sorteio da ordem das equipes e publicação dos nomes nos slots acima
-- [ ] Confirmar presença das equipes nas noites designadas
-- [ ] Divulgar o calendário remarcado às turmas (com a motivação e a fonte)
+- [x] Confirmar presença das equipes nas noites designadas
+- [x] Divulgar o calendário remarcado às turmas (com a motivação e a fonte)

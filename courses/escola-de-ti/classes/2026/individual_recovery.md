@@ -10,7 +10,7 @@ tags:
   - project/escola-de-ti
   - status/active
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-04
 ---
 # Recuperação Individual — Prova Prática e Entrevista
 
@@ -117,11 +117,11 @@ o HEAD final precisa estar verde.
 
 **Enunciado público da track:**
 
-- [README da track](exam-escola-ti/exams/2026/track-05-recuperacao-individual/README.md)
-- [ENUNCIADO completo](exam-escola-ti/exams/2026/track-05-recuperacao-individual/ENUNCIADO.md)
-- [Contrato máquina-legível](exam-escola-ti/exams/2026/track-05-recuperacao-individual/contrato.json)
-- [Rubrica](exam-escola-ti/exams/2026/track-05-recuperacao-individual/rubrica.json)
-- [Regras comuns](exam-escola-ti/docs/REGRAS.md)
+- [README da track](../../evaluation/exam-escola-ti/exams/2026/track-05-recuperacao-individual/README.md)
+- [ENUNCIADO completo](../../evaluation/exam-escola-ti/exams/2026/track-05-recuperacao-individual/ENUNCIADO.md)
+- [Contrato máquina-legível](../../evaluation/exam-escola-ti/exams/2026/track-05-recuperacao-individual/contrato.json)
+- [Rubrica](../../evaluation/exam-escola-ti/exams/2026/track-05-recuperacao-individual/rubrica.json)
+- [Regras comuns](../../evaluation/exam-escola-ti/docs/REGRAS.md)
 
 ## 4. Entrevista presencial
 

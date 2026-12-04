@@ -38,8 +38,10 @@ classes/
     ├── README.md
     ├── class_a.md
     ├── class_b.md
+    ├── evaluation_05_calendar.md
     ├── final_jury_presentation.md
     ├── final_jury_presentation_promotion.md
+    ├── individual_recovery.md
     ├── team_ranking.md
     ├── teams.md
     └── src/
@@ -58,6 +60,8 @@ Cada pasta/ano guarda o registro das equipes daquele período. Materiais das equ
 
 - [Resumo público das 15 equipes, propósitos e membros](teams.md)
 - [Ranking final das equipes pela nota da banca](team_ranking.md)
+- [Calendário da Avaliação 5](evaluation_05_calendar.md)
+- [Recuperação individual de 2026](individual_recovery.md)
 
 ## Sorteio das apresentações
 
@@ -91,7 +95,7 @@ seguem o padrão em inglês.
 ## Atendimentos
 
 A grade antiga de atendimentos a cada 15 minutos foi substituída pela
-[Avaliação 5 — calendário oficial](../../evaluation/evaluation_05_calendar.md).
+[Avaliação 5 — calendário oficial](evaluation_05_calendar.md).
 Cada apresentação com o professor dura **50 minutos**, incluindo demonstração e
 perguntas, com datas, equipes e horários definidos no calendário.
 
@@ -102,7 +106,7 @@ perguntas, com datas, equipes e horários definidos no calendário.
 
 **Etapas concluídas (nov/2026)**
 - 02/11/2026 (seg) - Todas as equipes deverão comentar uma Issue aberta no repositório `talks` com os artefatos em Git e commitados. Nao importa o formato do arquivo.
-- ~~03/11/2026 (ter)~~ — Avaliação 5 **remarcada** — tempestade com rajadas de vento atingiu Maringá na madrugada de 02/11 (sem danos humanos; Defesa Civil Nacional mobilizada — [fonte: gov.br/MDR](https://www.gov.br/mdr/pt-br/noticias/governo-federal-mobilizado-para-ajudar-maringa)). Novas datas: **10, 11, 17 e 18/11** (ter/qua), semana de 23/11 preservada para provas → ver [calendário completo](../../evaluation/evaluation_05_calendar.md) (ordem das equipes definida por sorteio).
+- ~~03/11/2026 (ter)~~ — Avaliação 5 **remarcada** — tempestade com rajadas de vento atingiu Maringá na madrugada de 02/11 (sem danos humanos; Defesa Civil Nacional mobilizada — [fonte: gov.br/MDR](https://www.gov.br/mdr/pt-br/noticias/governo-federal-mobilizado-para-ajudar-maringa)). Novas datas: **10, 11, 17 e 18/11** (ter/qua), semana de 23/11 preservada para provas → ver [calendário completo](evaluation_05_calendar.md) (ordem das equipes definida por sorteio).
 - nov/2026 — Devolutivas da prova (issue por aluno) + notas da Avaliação 4 fechadas — pré-requisito p/ fechamento do semestre
 
 **Apresentações finais — CONCLUÍDAS ✅**
