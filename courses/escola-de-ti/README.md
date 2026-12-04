@@ -59,12 +59,12 @@ escola-de-ti/
 ├── note_sdlc_spec_driven.md     ← apoio de conteúdo: SDLC + Spec-Driven Development
 ├── note_bibliography.md         ← bibliografia (livros, papers, docs de ferramentas)
 │
-└── evaluation/                  ← TODAS as avaliações vivem aqui
+└── evaluation/                  ← regras, critérios e métodos de avaliação;
+                                   documentos operacionais anuais ficam em classes/<ano>/
     ├── evaluation_01..06      ← 6 métodos de avaliação (notas e regras de cada um)
     ├── question_bank_evaluation_05.md  ← questões de exemplo (estudo p/ Avaliação 5)
     ├── jury_scorecard.md          ← ficha hackathon dos jurados (Avaliação 6)
     ├── templates/                 ← modelos públicos reutilizáveis por ano
-    ├── individual_recovery_2026.md ← guia público da recuperação (7 dias + entrevista)
     ├── exam-escola-ti/            ← (submódulo público) sistema de provas:
     │                                template único + exams/<ano>/<track>/ (overlay no dia da prova)
     ├── teacher-escola-ti/         ← (submódulo privado) material do docente:
@@ -84,7 +84,9 @@ classes/                           ← registros anuais e sorteio reprodutível
 ├── sorteio.py                     ← CLI com seed, separada por turma
 └── 2026/
     ├── teams.md                   ← propósitos e membros das 15 equipes
+    ├── evaluation_05_calendar.md  ← calendário das apresentações ao professor
     ├── final_jury_presentation.md ← jurados, sorteio e calendário de 2026
+    ├── individual_recovery.md     ← recuperação individual de 2026
     ├── team_ranking.md            ← ranking final das equipes pela A6
     ├── class_a.md                 ← 8 equipes da Turma A
     └── class_b.md                 ← 7 equipes da Turma B
