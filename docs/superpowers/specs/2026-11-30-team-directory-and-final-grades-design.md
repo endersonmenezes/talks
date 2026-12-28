@@ -1,3 +1,12 @@
+---
+title: "Diretório de equipes e notas finais — desenho"
+created: 2026-11-30
+updated: 2026-12-28
+status: done
+tags:
+  - kind/docs
+  - status/done
+---
 # Diretório de equipes e notas finais — desenho
 
 ## Intenção

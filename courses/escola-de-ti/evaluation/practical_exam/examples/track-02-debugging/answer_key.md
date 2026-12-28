@@ -40,7 +40,7 @@ Os 5 erros propositais deste arquivo:
 A sequência abaixo foi **confirmada rodando o `javac`** neste arquivo, passada a passada.
 Na prova real (Spring + React em Container/Compose), o ciclo é o mesmo, só muda a ferramenta:
 `docker compose build` (compilação) → `docker compose up` + `docker compose logs` (configuração e startup)
-— ou `podman-compose` no lugar de `docker compose`. Ver [[container-exemplo]].
+— ou `podman-compose` no lugar de `docker compose`. Ver [example-container](example-container.md).
 
 > 💡 Por que a jornada tem 4 rodadas e não 1: o compilador **revela os erros em camadas** —
 > cada rodada só mostra o que a fase atual consegue analisar. Quem tenta corrigir

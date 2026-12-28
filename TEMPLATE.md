@@ -1,7 +1,7 @@
 ---
 title: "TÍTULO DO EVENTO"
 type: talk
-# status: upcoming | active | past
+# status: upcoming | active | done
 status: active
 area: personal
 tags:

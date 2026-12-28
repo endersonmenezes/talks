@@ -8,7 +8,7 @@ tags:
   - area/personal
   - status/done
 created: 2019-10-11
-updated: 2026-09-08
+updated: 2026-12-28
 source: "https://www.meetup.com/pt-br/developerparana/events/265404132/?eventOrigin=group_events_list"
 event:
   name: "Hacktoberfest Maringá 2019"
@@ -40,4 +40,4 @@ event:
 
 ## Materiais e Fotos
 
-![Foto do Evento](assets/2019-10-11_hacktoberfest_maringa_photo1.jpeg)
+![Foto do Evento](../assets/2019-10-11_hacktoberfest_maringa_photo1.jpeg)

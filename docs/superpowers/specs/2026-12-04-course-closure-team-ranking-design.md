@@ -31,7 +31,7 @@ teacher. O pódio é Hospetse (93,0), Jaguara (92,5) e Ergane (83,3).
 - `classes/2026/src/team_ranking.svg`: arte vetorial em fundo escuro, com pódio,
   barras e tipografia legível.
 - `classes/2026/src/team_ranking.png`: versão rasterizada para compartilhamento.
-- Índices de 2026 atualizados para `status: completed`, com o curso regular marcado
+- Índices de 2026 atualizados para `status: done`, com o curso regular marcado
   como encerrado e sem etapas futuras pendentes.
 
 ## Regras do ranking

@@ -13,10 +13,10 @@ tags:
   - resource/data-engineering
   - status/active
 created: 2026-04-15
-updated: 2026-06-14
+updated: 2026-12-28
 ---
 
-← [[note_devops_mlops_eng_dados|Voltar ao Índice]]
+← [Voltar ao Índice](note_devops_mlops_eng_dados.md)
 
 # Método de Avaliação
 

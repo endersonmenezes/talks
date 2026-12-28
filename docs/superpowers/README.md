@@ -1,3 +1,12 @@
+---
+title: "Documentos de trabalho"
+created: 2026-12-04
+updated: 2026-12-28
+status: done
+tags:
+  - kind/docs
+  - status/done
+---
 # Documentos de trabalho
 
 Este diretório guarda documentos que explicam decisões com valor durável para o

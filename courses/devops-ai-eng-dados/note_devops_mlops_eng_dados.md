@@ -66,13 +66,13 @@ A entrega é feita via **repositório GitHub** com README, Containerfile, workfl
 
 ## Encontros
 
-- [[note_class_01|Encontro 1 — Fundamentos DevOps para Engenharia de Dados]]
-- [[note_class_02|Encontro 2 — CI, Kubernetes Local e DataOps]]
-- [[note_class_03|Encontro 3 — MLOps e Operacionalização de Modelos]]
+- [Encontro 1 — Fundamentos DevOps para Engenharia de Dados](note_class_01.md)
+- [Encontro 2 — CI, Kubernetes Local e DataOps](note_class_02.md)
+- [Encontro 3 — MLOps e Operacionalização de Modelos](note_class_03.md)
 
 ## Avaliação
 
-→ Detalhes em [[note_evaluation|Método de Avaliação]]
+→ Detalhes em [Método de Avaliação](note_evaluation.md)
 
 | Critério | Peso |
 |---|---|
@@ -83,7 +83,7 @@ A entrega é feita via **repositório GitHub** com README, Containerfile, workfl
 
 ## Bibliografia
 
-→ Lista completa em [[note_bibliography|Bibliografia e Referências]]
+→ Lista completa em [Bibliografia e Referências](note_bibliography.md)
 
 ## Notas
 

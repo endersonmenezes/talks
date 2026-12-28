@@ -64,7 +64,7 @@ Todo Markdown público usa as chaves em inglês do cofre:
 - `title`, `type`, `status`, `area`, `tags`, `created`, `updated`
 - `project` com o slug do curso
 - `status`: `active` no conteúdo perene, `draft` na edição preparada,
-  `completed` na edição encerrada, `template` nos modelos
+  `done` na edição encerrada, `template` nos modelos
 
 A prosa permanece em português. Tags seguem o vocabulário em inglês
 (`kind/index`, `status/active`, `resource/teaching`).
@@ -82,7 +82,7 @@ A prosa permanece em português. Tags seguem o vocabulário em inglês
    placeholders e sem dados do ano anterior.
 2. **Abrir.** Preencher turmas, calendário e links operacionais da edição.
 3. **Conduzir.** Atualizar somente os arquivos anuais enquanto a edição ocorre.
-4. **Encerrar.** Marcar a edição como `completed`, preservar o histórico e
+4. **Encerrar.** Marcar a edição como `done`, preservar o histórico e
    preparar a pasta do ano seguinte.
 5. **Revisar o perene.** Alterar ementa, rubrica ou bibliografia só quando a
    regra do curso mudar, nunca para registrar um fato de um único ano.

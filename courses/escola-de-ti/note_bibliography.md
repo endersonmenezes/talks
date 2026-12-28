@@ -16,10 +16,10 @@ tags:
   - resource/spec-driven
   - status/active
 created: 2026-09-07
-updated: 2026-09-07
+updated: 2026-12-28
 ---
 
-← [[note_escola_de_ti|Voltar à Visão Geral]]
+← [Voltar à Visão Geral](note_escola_de_ti.md)
 
 # Bibliografia e Referências
 
@@ -143,7 +143,7 @@ Referências que embasam os artefatos de **planejamento** (casos de uso, UML, DE
 - 📕 Livros: #14–#19 (Scrum, estimativa, sprints, equipes), #20–#21 (entrega contínua), #22 (refatoração), #23 (arquitetura), #24 (engenharia de software na prática)
 - 📖 Guias: W1 (Scrum Guide), W2 (Manifesto Ágil), W6 (Software Delivery Guide)
 - 🌱 Desafio opcional (SDD): W4 (Böckeler/Fowler), W5 (Thoughtworks Radar — Assess) + GitHub Spec Kit
-- Ver também: [[note_sdlc_spec_driven]]
+- Ver também: [note_sdlc_spec_driven](note_sdlc_spec_driven.md)
 
 ### Avaliações (base da 360 e do Clockify)
 - 📄 Papers: P3 (Topping), P4 (Falchikov & Goldfinch) — fundamentam a avaliação por pares

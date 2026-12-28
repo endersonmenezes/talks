@@ -1,7 +1,7 @@
 ---
 title: "DevOps, IA e Engenharia de Dados — Edição 2026"
 type: index
-status: completed
+status: done
 area: career
 project: devops-mlops-eng-dados
 tags:
@@ -9,7 +9,7 @@ tags:
   - area/career
   - project/devops-mlops-eng-dados
   - resource/teaching
-  - status/completed
+  - status/done
 created: 2026-12-28
 updated: 2026-12-28
 ---
