@@ -15,13 +15,18 @@ updated: 2026-12-28
 ---
 # Ranking final das equipes — 2027
 
-O ranking da edição 2027 será publicado depois da banca da Avaliação 6.
-Este arquivo ainda não contém equipes nem notas.
+> ⚠️ **Pendente de revisão.** O critério de ranking de 2026 usava a nota da
+> banca da Avaliação 6. A edição 2027 é anual em 2 semestres, e o sistema de
+> avaliação está pendente de revisão para esse formato.
 
-A classificação usará a **nota final da banca (A6)** e não divulgará notas
-individuais. O ranking de 2026 permanece em
+O ranking da edição 2027 será publicado depois do fechamento da edição, com o
+critério definido na revisão do sistema de avaliação. Este arquivo ainda não
+contém equipes nem notas.
+
+A classificação não divulgará notas individuais. O critério público será
+definido na revisão do sistema de avaliação. O ranking de 2026 permanece em
 [team_ranking.md](../2026/team_ranking.md).
 
-| Posição | Turma | Equipe | Nota final da banca (A6) |
-| ---: | :---: | --- | ---: |
-| — | — | a definir | — |
+| Posição | Turma | Equipe | Critério público |
+| ---: | :---: | --- | --- |
+| — | — | a definir | a definir |

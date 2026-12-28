@@ -10,9 +10,11 @@ tags:
   - resource/talks
   - status/done
 created: 2026-09-07
-updated: 2026-09-07
+updated: 2026-12-28
 ---
 # Tests — Cenários de teste (TDD)
+
+> ⚠️ **Pendente de revisão.** Este exemplo ilustra o modelo de avaliação usado em **2026**. A partir de **2027**, a Escola de TI passa a ser uma disciplina **anual em 2 semestres** (1º semestre: teoria e prática; 2º semestre: foco em prática). O sistema de avaliação está **pendente de revisão para o formato anual de 2 semestres a partir de 2027**. O conteúdo abaixo permanece como registro do modelo anterior até a revisão.
 
 Cada item abaixo vira um teste em `test_app.py`. Os casos de borda são obrigatórios.
 

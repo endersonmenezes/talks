@@ -21,7 +21,7 @@ de cada edição.
 
 | Curso | Nível | Pasta | Edições |
 | --- | --- | --- | --- |
-| [Escola de TI](escola-de-ti/README.md) | Graduação · Engenharia de Software · UniCesumar | [`escola-de-ti/`](escola-de-ti/README.md) | [2026 encerrada](escola-de-ti/classes/2026/README.md) · [2027 preparada](escola-de-ti/classes/2027/README.md) |
+| [Escola de TI](escola-de-ti/README.md) | Graduação · Engenharia de Software · UniCesumar · anual em 2 semestres a partir de 2027 | [`escola-de-ti/`](escola-de-ti/README.md) | [2026 encerrada](escola-de-ti/classes/2026/README.md) · [2027 preparada](escola-de-ti/classes/2027/README.md) |
 | [DevOps, IA e Engenharia de Dados](devops-ai-eng-dados/README.md) | Pós-graduação · Engenharia de Dados · UNICIVE | [`devops-ai-eng-dados/`](devops-ai-eng-dados/README.md) | [2026 encerrada](devops-ai-eng-dados/classes/2026/README.md) · [2027 preparada](devops-ai-eng-dados/classes/2027/README.md) |
 
 ## Padrão oficial de pastas
@@ -43,6 +43,8 @@ courses/<curso>/
 ### O que fica perene
 
 - Índice do curso, ementa, encontros, bibliografia e regras de avaliação.
+- Na Escola de TI, a partir de 2027 o curso é anual em 2 semestres; o sistema
+  de avaliação permanece em `evaluation/` e está pendente de revisão para esse formato.
 - Modelos reutilizáveis, exemplos didáticos e scripts compartilhados.
 - Links para sistemas de prova e materiais privados, sem copiar o conteúdo
   privado para a árvore pública.

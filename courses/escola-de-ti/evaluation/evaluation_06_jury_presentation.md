@@ -1,7 +1,7 @@
 ---
 title: "Evaluation 06 — Jury Presentation"
 type: evaluation
-status: active
+status: draft
 area: career
 project: escola-de-ti
 tags:
@@ -9,11 +9,13 @@ tags:
   - area/career
   - project/escola-de-ti
   - resource/teaching
-  - status/active
+  - status/draft
 created: 2026-09-07
 updated: 2026-12-28
 ---
 # Avaliação 06 — Banca de Apresentação
+
+> ⚠️ **Pendente de revisão.** Este documento descreve o sistema de avaliação usado em **2026**. A partir de **2027**, a Escola de TI passa a ser uma disciplina **anual em 2 semestres**: o **1º semestre** combina teoria e prática, e o **2º semestre** tem foco intensivo em prática. O sistema de avaliação está **pendente de revisão para o formato anual de 2 semestres a partir de 2027**. O conteúdo abaixo permanece como registro do modelo anterior até a revisão.
 
 Apresentação **formal das equipes perante banca de avaliação**, em formato
 **pitch + perguntas**, estilo hackathon. Datas, local, duração, jurados e ordem

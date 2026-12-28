@@ -5,9 +5,11 @@ status: template
 area: career
 project: escola-de-ti
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-28
 ---
 # Avaliação — Banca de Apresentação {{YEAR}}
+
+> ⚠️ **Pendente de revisão.** Este documento descreve o sistema de avaliação usado em **2026**. A partir de **2027**, a Escola de TI passa a ser uma disciplina **anual em 2 semestres**: o **1º semestre** combina teoria e prática, e o **2º semestre** tem foco intensivo em prática. O sistema de avaliação está **pendente de revisão para o formato anual de 2 semestres a partir de 2027**. O conteúdo abaixo permanece como registro do modelo anterior até a revisão.
 
 > Modelo público. Copiar para `classes/<ano>/final_jury_presentation.md`,
 > substituir todos os campos `{{...}}`, revisar os tempos e remover esta

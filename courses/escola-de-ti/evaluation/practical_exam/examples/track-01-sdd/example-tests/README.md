@@ -10,9 +10,11 @@ tags:
   - resource/talks
   - status/done
 created: 2026-09-08
-updated: 2026-09-08
+updated: 2026-12-28
 ---
 # Correção da Carreira 01 — exemplo real executado (correção multi-agentica)
+
+> ⚠️ **Pendente de revisão.** Este documento descreve o sistema de avaliação usado em **2026**. A partir de **2027**, a Escola de TI passa a ser uma disciplina **anual em 2 semestres**: o **1º semestre** combina teoria e prática, e o **2º semestre** tem foco intensivo em prática. O sistema de avaliação está **pendente de revisão para o formato anual de 2 semestres a partir de 2027**. O conteúdo abaixo permanece como registro do modelo anterior até a revisão.
 
 > ⚠️ **Tudo nesta pasta é um EXEMPLO de formato**: o problema, o contrato, os
 > casos de teste e os valores da prova real são **diferentes**. A suíte real é

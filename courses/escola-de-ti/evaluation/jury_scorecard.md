@@ -1,18 +1,20 @@
 ---
 title: "Jury Scorecard (Hackathon Style)"
 type: reference
-status: active
+status: draft
 area: career
 project: escola-de-ti
 tags:
   - kind/reference
   - area/career
   - project/escola-de-ti
-  - status/active
+  - status/draft
 created: 2026-09-07
-updated: 2026-11-30
+updated: 2026-12-28
 ---
 # 🏆 Ficha de Avaliação dos Jurados — Banca de Apresentação
+
+> ⚠️ **Pendente de revisão.** Este documento descreve o sistema de avaliação usado em **2026**. A partir de **2027**, a Escola de TI passa a ser uma disciplina **anual em 2 semestres**: o **1º semestre** combina teoria e prática, e o **2º semestre** tem foco intensivo em prática. O sistema de avaliação está **pendente de revisão para o formato anual de 2 semestres a partir de 2027**. O conteúdo abaixo permanece como registro do modelo anterior até a revisão.
 
 > Preencha **uma ficha por equipe**, de forma **independente** (sem consenso
 > com os outros jurados durante a avaliação). Tempo médio: 3 min por equipe.

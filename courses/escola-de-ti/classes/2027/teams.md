@@ -15,9 +15,10 @@ updated: 2026-12-28
 ---
 # Equipes 2027
 
-Resumo público das equipes da edição 2027. Substitua os placeholders quando
-as equipes forem formadas. Publique somente dados autorizados: propósito,
-membros e contas do GitHub já liberadas pelos alunos.
+Resumo público das equipes da edição anual 2027, acompanhadas ao longo dos
+2 semestres. Substitua os placeholders quando as equipes forem formadas.
+Publique somente dados autorizados: propósito, membros e contas do GitHub
+já liberadas pelos alunos.
 
 Não copiar equipes, nomes ou contas da edição 2026.
 
