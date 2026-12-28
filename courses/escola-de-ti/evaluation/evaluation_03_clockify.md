@@ -1,18 +1,20 @@
 ---
 title: "Evaluation 03 — Clockify Reports"
 type: evaluation
-status: active
+status: draft
 area: career
 project: escola-de-ti
 tags:
   - kind/evaluation
   - area/career
   - project/escola-de-ti
-  - status/active
+  - status/draft
 created: 2026-09-07
-updated: 2026-09-08
+updated: 2026-12-28
 ---
 # Avaliação 03 — Relatórios do Clockify (tempo dedicado × retorno)
+
+> ⚠️ **Pendente de revisão.** Este documento descreve o sistema de avaliação usado em **2026**. A partir de **2027**, a Escola de TI passa a ser uma disciplina **anual em 2 semestres**: o **1º semestre** combina teoria e prática, e o **2º semestre** tem foco intensivo em prática. O sistema de avaliação está **pendente de revisão para o formato anual de 2 semestres a partir de 2027**. O conteúdo abaixo permanece como registro do modelo anterior até a revisão.
 
 O [Clockify](https://clockify.me/) é, mais que um microgerenciamento, a **base da noção de
 tempo dedicado × retorno** de cada equipe: quanto tempo uma feature, uma documentação

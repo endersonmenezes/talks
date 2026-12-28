@@ -18,11 +18,16 @@ updated: 2026-12-28
 Disciplina do curso de **Engenharia de Software** da **UniCesumar**.
 Simula o dia a dia de trabalho e a organização de um projeto de software, desenvolvido **em equipes**.
 
+A partir de **2027**, o curso é **anual (2 semestres)**: o professor acompanha a
+turma o ano inteiro. O **1º semestre** combina teoria e prática; o **2º semestre**
+tem foco intensivo em prática. O [sistema de avaliação](evaluation/README.md)
+está **pendente de revisão** para esse formato.
+
 O conteúdo perene — visão geral, avaliações, bibliografia e exemplos — permanece
 nesta pasta. Datas, turmas, equipes e resultados de cada edição ficam em
 [`classes/`](classes/README.md).
 
-**Edições:** [2026 encerrada](classes/2026/README.md) · [2027 preparada](classes/2027/README.md).
+**Edições:** [2026 encerrada](classes/2026/README.md) · [2027 preparada — anual, 2 semestres](classes/2027/README.md).
 
 ## 🎯 Filosofia da Disciplina
 
@@ -36,6 +41,7 @@ nesta pasta. Datas, turmas, equipes e resultados de cada edição ficam em
 | [`note_escola_de_ti.md`](note_escola_de_ti.md) | 📋 **Visão Geral** — contexto, filosofia e artefatos exigidos por fase |
 | [`note_sdlc_spec_driven.md`](note_sdlc_spec_driven.md) | 🔄 **SDLC + Spec-Driven Development** — nota de apoio para a fase de código |
 | [`note_bibliography.md`](note_bibliography.md) | 📚 **Bibliografia** — 24 livros, 4 papers (DOI), artigos/guias oficiais e docs de ferramentas |
+| [`evaluation/README.md`](evaluation/README.md) | 📊 **Sistema de avaliação** — índice do modelo 2026, pendente de revisão para 2027 |
 | [`evaluation/evaluation_01_artifacts.md`](evaluation/evaluation_01_artifacts.md) | 📊 **Avaliação 1** — Artefatos (sem nota direta — base e alavanca das demais avaliações) |
 | [`evaluation/evaluation_02_peer_review_360.md`](evaluation/evaluation_02_peer_review_360.md) | 📊 **Avaliação 2** — Avaliação 360 (formulários quinzenais via WhatsApp) |
 | [`evaluation/evaluation_03_clockify.md`](evaluation/evaluation_03_clockify.md) | 📊 **Avaliação 3** — Relatórios do Clockify (tempo × retorno, marco de 1000h/equipe) |
@@ -51,7 +57,9 @@ nesta pasta. Datas, turmas, equipes e resultados de cada edição ficam em
 | [`classes/2026/README.md`](classes/2026/README.md) | 🏫 **Turmas 2026 — edição encerrada** — 2 turmas, 15 equipes, banca, ranking e recuperação concluída |
 | [`classes/2026/individual_recovery.md`](classes/2026/individual_recovery.md) | 🧭 **Recuperação individual 2026** — registro histórico da prova prática de 7 dias + entrevista presencial |
 | [`classes/2026/team_ranking.md`](classes/2026/team_ranking.md) | 🏆 **Ranking das equipes 2026** — classificação visual pela nota final da banca (A6) |
-| [`classes/2027/README.md`](classes/2027/README.md) | 🏫 **Turmas 2027 — edição preparada** — arquivos anuais com placeholders |
+| [`classes/2027/README.md`](classes/2027/README.md) | 🏫 **Turmas 2027 — edição anual preparada** — 2 semestres, com placeholders de ementa e avaliação |
+| [`classes/2027/semester_1.md`](classes/2027/semester_1.md) | 📘 **2027 — 1º semestre** — teoria e prática; ementa e calendário a definir |
+| [`classes/2027/semester_2.md`](classes/2027/semester_2.md) | 📗 **2027 — 2º semestre** — foco em prática; ementa e calendário a definir |
 
 ## 🗺️ Mapa de Navegação
 
@@ -66,6 +74,8 @@ escola-de-ti/
 │
 └── evaluation/                  ← regras, critérios e métodos de avaliação;
                                    documentos operacionais anuais ficam em classes/<ano>/
+                                   modelo 2026 pendente de revisão para o formato anual de 2027
+    ├── README.md              ← índice do sistema de avaliação
     ├── evaluation_01..06      ← 6 métodos de avaliação (notas e regras de cada um)
     ├── question_bank_evaluation_05.md  ← questões de exemplo (estudo p/ Avaliação 5)
     ├── jury_scorecard.md          ← ficha hackathon dos jurados (Avaliação 6)
@@ -95,8 +105,10 @@ classes/                           ← registros anuais e sorteio reprodutível
 │   ├── team_ranking.md            ← ranking final das equipes pela A6
 │   ├── class_a.md                 ← 8 equipes da Turma A
 │   └── class_b.md                 ← 7 equipes da Turma B
-└── 2027/                          ← edição preparada, com placeholders
+└── 2027/                          ← edição anual preparada, 2 semestres
     ├── README.md
+    ├── semester_1.md              ← 1º semestre: teoria e prática
+    ├── semester_2.md              ← 2º semestre: foco em prática
     ├── teams.md
     ├── class_a.md
     ├── class_b.md
@@ -106,6 +118,6 @@ classes/                           ← registros anuais e sorteio reprodutível
     └── team_ranking.md
 ```
 
-**Para agents:** o material é 100% Markdown + exemplos de código executáveis. Os arquivos de avaliação (`evaluation_0X`) são a fonte da verdade sobre notas e regras; os exemplos em `practical_exam/examples/` ilustram o formato e **não refletem os problemas reais da prova** — as provas reais são publicadas como `exams/<ano>/<track>/` no submódulo `exam-escola-ti` **apenas no dia da prova**.
+**Para agents:** o material é 100% Markdown + exemplos de código executáveis. Os arquivos de avaliação (`evaluation_0X`) registram o modelo usado em 2026 e estão pendentes de revisão para 2027; os exemplos em `practical_exam/examples/` ilustram o formato e **não refletem os problemas reais da prova** — as provas reais são publicadas como `exams/<ano>/<track>/` no submódulo `exam-escola-ti` **apenas no dia da prova**.
 
-> ⚖️ **Composição final:** A4, A5 e A6 têm igual peso na média aritmética da disciplina. A edição 2026 foi encerrada com as três avaliações consolidadas e com a recuperação individual fechada. A edição 2027 está preparada em `classes/2027/`.
+> ⚖️ **Composição final de 2026:** A4, A5 e A6 tiveram igual peso na média aritmética da disciplina. A edição 2026 foi encerrada com as três avaliações consolidadas e com a recuperação individual fechada. A edição 2027 é anual, em 2 semestres, e o sistema de avaliação está pendente de revisão.

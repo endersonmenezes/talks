@@ -42,7 +42,7 @@ Disciplinas lecionadas com materiais, bibliografia e anotações abertas.
 O padrão de pastas, frontmatter e ciclo anual está em [`courses/README.md`](courses/README.md).
 
 - [DevOps, IA e Engenharia de Dados](courses/devops-ai-eng-dados/README.md) — pós-graduação em Engenharia de Dados: conteúdo perene e edições em `classes/` ([2026 encerrada](courses/devops-ai-eng-dados/classes/2026/README.md), [2027 preparada](courses/devops-ai-eng-dados/classes/2027/README.md))
-- [Escola de TI](courses/escola-de-ti/README.md) — disciplina de Engenharia de Software (UniCesumar): projeto em equipes, artefatos, avaliações e prova prática; [2026 encerrada](courses/escola-de-ti/classes/2026/README.md), [2027 preparada](courses/escola-de-ti/classes/2027/README.md)
+- [Escola de TI](courses/escola-de-ti/README.md) — disciplina de Engenharia de Software (UniCesumar): projeto em equipes; a partir de 2027, curso anual em 2 semestres; [2026 encerrada](courses/escola-de-ti/classes/2026/README.md), [2027 preparada](courses/escola-de-ti/classes/2027/README.md)
 
 ---
 

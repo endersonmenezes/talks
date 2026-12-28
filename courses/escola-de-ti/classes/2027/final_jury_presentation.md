@@ -15,12 +15,16 @@ updated: 2026-12-28
 ---
 # Banca final de 2027
 
-Registro anual da **Avaliação 6**, com jurados, sorteio e calendário. Os critérios
-e a consolidação das notas estão nas
+> ⚠️ **Pendente de revisão.** Este registro segue o modelo de Avaliação 6 usado
+> em 2026. A edição 2027 é anual em 2 semestres, e o sistema de avaliação está
+> pendente de revisão para esse formato.
+
+Registro anual preparado para a **Avaliação 6**, com jurados, sorteio e calendário.
+Os critérios e a consolidação das notas estão nas
 [regras gerais da avaliação](../../evaluation/evaluation_06_jury_presentation.md).
 
-Edição preparada. Substitua os campos `{{...}}` quando a banca for confirmada.
-Não copiar jurados, seed ou ordem de 2026.
+Edição preparada. Substitua os campos `{{...}}` somente se a banca for confirmada
+depois da revisão do sistema de avaliação. Não copiar jurados, seed ou ordem de 2026.
 
 ## Informações gerais
 

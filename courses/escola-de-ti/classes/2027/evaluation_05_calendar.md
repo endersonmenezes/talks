@@ -14,10 +14,16 @@ updated: 2026-12-28
 ---
 # Avaliação 5 — Calendário de Apresentações 2027
 
-Calendário oficial dos slots de apresentação da
+> ⚠️ **Pendente de revisão.** Este calendário segue o modelo de avaliação de
+> 2026. A edição 2027 é anual em 2 semestres, e o sistema de avaliação está
+> pendente de revisão para esse formato. Confirme se este instrumento permanece
+> antes de preencher datas.
+
+Calendário preparado para os slots de apresentação da
 [Avaliação 5 — Apresentação (equipe + professor)](../../evaluation/evaluation_05_presentation.md).
-Preencha datas, horários e a ordem sorteada quando a edição 2027 estiver
-em andamento. Não reutilizar equipes nem horários de 2026.
+Preencha datas, horários e a ordem sorteada somente depois da revisão do
+sistema de avaliação e da abertura da edição 2027. Não reutilizar equipes
+nem horários de 2026.
 
 ## Regras dos slots
 

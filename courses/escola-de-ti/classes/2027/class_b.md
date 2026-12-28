@@ -15,8 +15,10 @@ updated: 2026-12-28
 ---
 # Turma B — 2027
 
-Edição preparada. Preencha as equipes depois da formação dos grupos e
-registre aqui apenas o andamento público da turma.
+Edição anual 2027, em 2 semestres: [1º semestre — teoria e prática](semester_1.md)
+e [2º semestre — foco em prática](semester_2.md). Preencha as equipes depois da
+formação dos grupos e registre aqui apenas o andamento público da turma.
+O sistema de avaliação está pendente de revisão.
 
 ## Equipes
 
@@ -25,6 +27,6 @@ registre aqui apenas o andamento público da turma.
 | 1 | {{NOME_DA_EQUIPE}} | pendente |
 
 O [resumo público das equipes](teams.md) reúne propósitos e membros.
-A ordem da Avaliação 5 ficará no [calendário](evaluation_05_calendar.md).
-A banca da Avaliação 6 será registrada em
-[jurados, seed e ordem](final_jury_presentation.md).
+Os registros de [Avaliação 5](evaluation_05_calendar.md) e
+[banca final](final_jury_presentation.md) ficam como placeholders até a
+revisão do sistema de avaliação.

@@ -14,9 +14,13 @@ updated: 2026-12-28
 ---
 # Recuperação Individual — Prova Prática e Entrevista
 
+> ⚠️ **Pendente de revisão.** Este guia reproduz o formato de recuperação de
+> 2026. A edição 2027 é anual em 2 semestres, e o sistema de avaliação está
+> pendente de revisão para esse formato.
+
 Guia preparado para a edição 2027. Tema, janela, track e links do enunciado
-serão preenchidos quando a recuperação deste ano for publicada. O formato
-de 2026 permanece em
+serão preenchidos somente se a recuperação deste ano for publicada depois da
+revisão. O formato de 2026 permanece em
 [recuperação individual de 2026](../2026/individual_recovery.md).
 
 Avaliação individual para consolidação das competências da disciplina, composta

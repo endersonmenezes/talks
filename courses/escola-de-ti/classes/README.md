@@ -22,18 +22,19 @@ público das equipes. O script [`sorteio.py`](sorteio.py) fica na raiz de
 ## Anos
 
 - [2026](2026/README.md) — edição encerrada: 2 turmas, 15 equipes, banca final, [ranking das equipes](2026/team_ranking.md) e [recuperação individual](2026/individual_recovery.md) concluída.
-- [2027](2027/README.md) — edição preparada: arquivos anuais com placeholders, sem equipes, notas ou calendário preenchidos.
+- [2027](2027/README.md) — edição anual preparada em 2 semestres: 1º semestre com teoria e prática, 2º semestre com foco em prática; placeholders sem equipes, notas ou calendário preenchidos. O [sistema de avaliação](../evaluation/README.md) está pendente de revisão para esse formato.
 
 ## Preparar um novo ano
 
 1. Criar `classes/<ano>/teams.md` com `## Turma A` e `## Turma B`; cada equipe
    deve ter um título `### Nome da Equipe`. Manter nesse arquivo somente dados
    públicos, como propósito, membros e contas do GitHub já autorizadas.
-2. Criar `<ano>/README.md` e os registros das turmas, seguindo a estrutura de
-   2026 e adaptando datas, quantidades e links. Copiar também
-   `evaluation_05_calendar.md` e `individual_recovery.md` para a pasta do ano quando
-   essas atividades existirem, atualizando datas, equipes, track e links.
-   Não copiar nomes, equipes, seeds, notas ou rankings de um ano anterior.
+2. Criar `<ano>/README.md` e os registros das turmas. A partir de 2027, a
+   edição é anual em 2 semestres: documentar o 1º semestre (teoria e prática)
+   e o 2º semestre (foco em prática). Copiar calendários, recuperação ou banca
+   somente depois que o sistema de avaliação revisado confirmar esses
+   instrumentos. Não copiar nomes, equipes, seeds, notas ou rankings de um
+   ano anterior.
 3. Testar a leitura e realizar o sorteio:
 
    ```bash
@@ -75,8 +76,10 @@ classes/
 │   ├── team_ranking.md
 │   ├── teams.md
 │   └── src/
-└── 2027/                          ← edição preparada
+└── 2027/                          ← edição anual preparada, 2 semestres
     ├── README.md
+    ├── semester_1.md
+    ├── semester_2.md
     ├── class_a.md
     ├── class_b.md
     ├── evaluation_05_calendar.md
