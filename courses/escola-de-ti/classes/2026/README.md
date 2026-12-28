@@ -11,13 +11,15 @@ tags:
   - resource/teaching
   - status/completed
 created: 2026-09-07
-updated: 2026-12-04
+updated: 2026-12-28
 ---
 # Turmas 2026
 
 Espaço dedicado às turmas de 2026 da disciplina **Escola de TI** (Engenharia de Software, UniCesumar).
 
-**Edição encerrada em 04/12/2026.** Avaliações, bancas e consolidação do curso regular concluídas.
+**Edição encerrada.** O curso regular foi consolidado em 04/12/2026. A
+[recuperação individual](individual_recovery.md) também foi encerrada; o ano
+letivo de 2026 está fechado e permanece apenas como histórico público.
 
 ## Turmas
 
@@ -61,7 +63,7 @@ Cada pasta/ano guarda o registro das equipes daquele período. Materiais das equ
 - [Resumo público das 15 equipes, propósitos e membros](teams.md)
 - [Ranking final das equipes pela nota da banca](team_ranking.md)
 - [Calendário da Avaliação 5](evaluation_05_calendar.md)
-- [Recuperação individual de 2026](individual_recovery.md)
+- [Recuperação individual de 2026 — edição encerrada](individual_recovery.md)
 
 ## Sorteio das apresentações
 

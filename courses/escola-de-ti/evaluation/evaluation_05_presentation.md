@@ -10,7 +10,7 @@ tags:
   - project/escola-de-ti
   - status/active
 created: 2026-09-07
-updated: 2026-12-04
+updated: 2026-12-28
 ---
 # Avaliação 05 — Apresentação (equipe + professor)
 
@@ -52,6 +52,11 @@ apoiada em evidências.
 ## 🔄 Dinâmica
 
 **50 minutos por equipe**, incluindo apresentação curta, demonstração e
-perguntas. Datas, horários e ordem sorteada estão no
-[calendário oficial](../classes/2026/evaluation_05_calendar.md). Membros presentes
-obrigatoriamente.
+perguntas. Datas, horários e ordem sorteada ficam no calendário da edição
+corrente, listado no [mapa anual das turmas](../classes/README.md). Membros
+presentes obrigatoriamente.
+
+## Edições
+
+- [2026 — calendário encerrado](../classes/2026/evaluation_05_calendar.md)
+- [2027 — calendário preparado](../classes/2027/evaluation_05_calendar.md)

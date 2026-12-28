@@ -11,7 +11,7 @@ tags:
   - resource/teaching
   - status/active
 created: 2026-09-07
-updated: 2026-12-01
+updated: 2026-12-28
 ---
 # Avaliação 06 — Banca de Apresentação
 
@@ -22,6 +22,7 @@ das equipes são registrados no documento de cada edição.
 ## Edições
 
 - [2026 — jurados, sorteio e calendário das bancas finais](../classes/2026/final_jury_presentation.md)
+- [2027 — banca preparada, com campos anuais ainda em placeholder](../classes/2027/final_jury_presentation.md)
 
 ## 🎯 Regras gerais
 
