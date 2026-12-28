@@ -30,7 +30,7 @@ flowchart LR
 > 📁 Arquivos prontos para os labs: `encontro3-files/`
 > Inclui scripts de treino, dvc setup, API de serving.
 ---
-← [[note_class_02|Encontro 2]] | [[note_devops_mlops_eng_dados|Voltar ao Índice]]
+← [Encontro 2](note_class_02.md) | [Voltar ao Índice](note_devops_mlops_eng_dados.md)
 
 # Encontro 3 — MLOps e Operacionalização de Modelos
 

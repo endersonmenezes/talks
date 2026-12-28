@@ -1,7 +1,7 @@
 ---
 title: Escola de TI — Class B (2026)
 type: note
-status: completed
+status: done
 area: career
 project: escola-de-ti
 tags:
@@ -9,7 +9,7 @@ tags:
   - area/career
   - project/escola-de-ti
   - resource/teaching
-  - status/completed
+  - status/done
 created: 2026-09-07
 updated: 2026-12-04
 ---

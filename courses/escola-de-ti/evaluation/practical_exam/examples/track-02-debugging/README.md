@@ -27,6 +27,6 @@ Arquivos:
 
 O que a prova real adiciona: app Spring Boot + React distribuída em Compose, com erros
 nas 3 camadas (compilação, configuração, startup) — ver a Base de Notas em
-`../../evaluation_04_practical_exam.md`.
+[evaluation_04_practical_exam.md](../../../evaluation_04_practical_exam.md).
 
 > ⚠️ Exemplo de formato: o projeto, os erros e os valores da prova real são diferentes.

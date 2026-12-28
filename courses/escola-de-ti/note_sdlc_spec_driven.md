@@ -12,11 +12,11 @@ tags:
   - resource/spec-driven
   - status/active
 created: 2026-09-07
-updated: 2026-09-08
+updated: 2026-12-28
 ---
 # SDLC e Spec-Driven Development — Nota de Apoio
 
-← [[note_escola_de_ti|Voltar à Visão Geral]]
+← [Voltar à Visão Geral](note_escola_de_ti.md)
 
 Nota de apoio para as equipes sobre **gestão do ciclo de vida de desenvolvimento (SDLC)**
 e o desafio opcional de **Spec-Driven Development (SDD)** na fase de código.
@@ -69,6 +69,6 @@ estilo de código, restrições de UX) aplicada a todas as specs futuras.
 
 ## 🔗 Ligações
 
-- Artefatos exigidos: [[note_escola_de_ti]]
-- Justificativas de decisão: ADRs (ver [[note_bibliography]])
-- Avaliação: [[evaluation_01_artifacts]]
+- Artefatos exigidos: [note_escola_de_ti](note_escola_de_ti.md)
+- Justificativas de decisão: ADRs (ver [note_bibliography](note_bibliography.md))
+- Avaliação: [evaluation_01_artifacts](evaluation/evaluation_01_artifacts.md)

@@ -8,7 +8,7 @@ tags:
   - area/personal
   - status/done
 created: 2020-02-11
-updated: 2026-09-08
+updated: 2026-12-28
 source: "https://www.meetup.com/pt-br/developerparana/events/268510043/?eventOrigin=group_events_list"
 event:
   name: "Dia da Internet Segura 2020"
@@ -50,4 +50,4 @@ Mesa Redonda com 5 profissionais debatendo uso seguro, ético e responsável da 
 
 ## Materiais e Fotos
 
-![Foto do Evento](assets/2020-02-11_dia_da_internet_segura_photo1.jpeg)
+![Foto do Evento](../assets/2020-02-11_dia_da_internet_segura_photo1.jpeg)

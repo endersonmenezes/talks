@@ -8,7 +8,7 @@ tags:
   - area/personal
   - status/active
 created: 2026-05-25
-updated: 2026-09-08
+updated: 2026-12-28
 source:
 ---
 
@@ -73,8 +73,8 @@ A narrativa dominante na última década foi: *"suba tudo na nuvem, não se preo
 
 **Por que a reversão? Três fatores convergentes:**
 
-1. **Custo**: os preços de cloud subiram consistentemente. A Amazon aumentou preços de instâncias EC2 em 2023. Serviços managed (RDS, ElastiCache, Lambda) têm custos que escalam depressa com o uso. [[#^ref-2-1|[2.1]]]
-2. **Privacidade e soberania de dados**: a LGPD (Brasil, Lei 13.709/2018) e o GDPR (UE, Regulamento 2016/679) tornaram a localização e o controle dos dados uma questão legal, não apenas filosófica. [[#^ref-2-2|[2.2]]]
+1. **Custo**: os preços de cloud subiram consistentemente. A Amazon aumentou preços de instâncias EC2 em 2023. Serviços managed (RDS, ElastiCache, Lambda) têm custos que escalam depressa com o uso. [2.1](#ref-2-1)
+2. **Privacidade e soberania de dados**: a LGPD (Brasil, Lei 13.709/2018) e o GDPR (UE, Regulamento 2016/679) tornaram a localização e o controle dos dados uma questão legal, não apenas filosófica. [2.2](#ref-2-2)
 3. **Hardware ARM acessível**: Raspberry Pi 4/5, Orange Pi e similares transformaram um SBC de US$ 35–70 em um servidor doméstico viável para cargas modestas.
 
 **A questão filosófica:**
@@ -83,7 +83,7 @@ A narrativa dominante na última década foi: *"suba tudo na nuvem, não se preo
 
 Virou meme, mas contém uma verdade fundamental: toda infraestrutura "sem servidor" tem servidores — você simplesmente não os vê nem os controla. O preço da conveniência é a dependência e a perda de soberania sobre seus dados e processos.
 
-**O que é computação em nuvem, afinal?** O NIST (National Institute of Standards and Technology) define formalmente: *"a model for enabling ubiquitous, convenient, on-demand network access to a shared pool of configurable computing resources"* [[#^ref-2-3|[2.3]]]. Cinco características essenciais: *on-demand self-service*, *broad network access*, *resource pooling*, *rapid elasticity*, *measured service*. É uma definição de conveniência — não de inevitabilidade.
+**O que é computação em nuvem, afinal?** O NIST (National Institute of Standards and Technology) define formalmente: *"a model for enabling ubiquitous, convenient, on-demand network access to a shared pool of configurable computing resources"* [2.3](#ref-2-3). Cinco características essenciais: *on-demand self-service*, *broad network access*, *resource pooling*, *rapid elasticity*, *measured service*. É uma definição de conveniência — não de inevitabilidade.
 
 Para uma ONG como a Codaqui, que publica transparência financeira de membros e processa doações via Stripe, a questão de quem controla esses dados não é abstrata.
 
@@ -95,9 +95,9 @@ Para uma ONG como a Codaqui, que publica transparência financeira de membros e 
 
 **O caso DHH e 37signals (2022–2023)**
 
-Em outubro de 2022, David Heinemeier Hansson (criador do Ruby on Rails, co-fundador do Basecamp e do serviço de e-mail HEY) publicou um artigo direto ao ponto: *"Why we're leaving the cloud"*. A empresa, que processava dezenas de milhões de e-mails por dia no AWS e Google Cloud, calculou que gastaria **US$ 3,2 milhões em nuvem em 2023** — valor que, investido em servidores próprios, seria amortizado em menos de dois anos. Em março de 2023, a empresa anunciou a conclusão da migração. [[#^ref-3-1|[3.1]]]
+Em outubro de 2022, David Heinemeier Hansson (criador do Ruby on Rails, co-fundador do Basecamp e do serviço de e-mail HEY) publicou um artigo direto ao ponto: *"Why we're leaving the cloud"*. A empresa, que processava dezenas de milhões de e-mails por dia no AWS e Google Cloud, calculou que gastaria **US$ 3,2 milhões em nuvem em 2023** — valor que, investido em servidores próprios, seria amortizado em menos de dois anos. Em março de 2023, a empresa anunciou a conclusão da migração. [3.1](#ref-3-1)
 
-O movimento atraiu atenção de todo o mercado, e a Andreessen Horowitz (a16z) publicou um estudo complementar: *"The Cost of Cloud, a Trillion Dollar Paradox"* (2021). A conclusão: empresas de software maduras gastam entre **50% e 80%** de suas receitas brutas em infraestrutura de nuvem. [[#^ref-3-2|[3.2]]]
+O movimento atraiu atenção de todo o mercado, e a Andreessen Horowitz (a16z) publicou um estudo complementar: *"The Cost of Cloud, a Trillion Dollar Paradox"* (2021). A conclusão: empresas de software maduras gastam entre **50% e 80%** de suas receitas brutas em infraestrutura de nuvem. [3.2](#ref-3-2)
 
 **Mas isso vale para a Codaqui?**
 
@@ -154,7 +154,7 @@ A decisão da Codaqui foi consciente: a API é importante, mas uma intermitênci
 
 **NestJS (Backend)**
 
-NestJS é um framework Node.js para APIs server-side escaláveis, inspirado fortemente na arquitetura do Angular. Usa TypeScript por padrão, injeção de dependência nativa e decorators para definir módulos, controllers e services. [[#^ref-4-1|[4.1]]]
+NestJS é um framework Node.js para APIs server-side escaláveis, inspirado fortemente na arquitetura do Angular. Usa TypeScript por padrão, injeção de dependência nativa e decorators para definir módulos, controllers e services. [4.1](#ref-4-1)
 
 Por que NestJS e não Express puro, Fastify ou Go?
 
@@ -180,7 +180,7 @@ Banco relacional open source, com suporte nativo a JSON, full-text search, parti
 
 **Podman (e não Docker)**
 
-Podman é um runtime de containers compatível com Docker, mas com uma diferença arquitetural importante: **sem daemon root**. Cada container roda como processo filho do usuário que o iniciou — sem o `dockerd` privilegiado em background. Isso melhora a postura de segurança e é o padrão recomendado em ambientes Linux modernos, inclusive em distribuições Red Hat e derivados. [[#^ref-4-2|[4.2]]]
+Podman é um runtime de containers compatível com Docker, mas com uma diferença arquitetural importante: **sem daemon root**. Cada container roda como processo filho do usuário que o iniciou — sem o `dockerd` privilegiado em background. Isso melhora a postura de segurança e é o padrão recomendado em ambientes Linux modernos, inclusive em distribuições Red Hat e derivados. [4.2](#ref-4-2)
 
 Para o desenvolvedor, a experiência é idêntica:
 
@@ -321,7 +321,7 @@ Solução ingênua: compilar direto no Pi. Funciona, mas compilar TypeScript + N
 
 **A solução: builds multi-arch com Docker buildx e QEMU**
 
-O `buildx` é uma [extensão do Docker](https://github.com/docker/buildx)  que usa o emulador QEMU para simular outras arquiteturas durante o build. [[#^ref-6-1|[6.1]]] Você compila uma imagem ARM64 no seu x86, envia para um registry, e o Pi apenas faz o pull da imagem pronta — sem compilar nada.
+O `buildx` é uma [extensão do Docker](https://github.com/docker/buildx)  que usa o emulador QEMU para simular outras arquiteturas durante o build. [6.1](#ref-6-1) Você compila uma imagem ARM64 no seu x86, envia para um registry, e o Pi apenas faz o pull da imagem pronta — sem compilar nada.
 
 ```bash
 # Habilitar buildx com suporte multi-arch
@@ -423,7 +423,7 @@ Esse fluxo pode ser totalmente automatizado com GitHub Actions — um `push` na 
 
 > *Slides: diagrama do tunnel — conexão de saída, não de entrada*
 
-> Esta seção é baseada no artigo publicado no blog da Codaqui: [Cloudflare Tunnel: economizando IPv4 ao expor serviços em VMs](https://codaqui.dev/blog/2025/08/22/cloudflare-tunnel-economizando-ipv4-ao-expor-servicos-em-vms) [[#^ref-7-2|[7.2]]]
+> Esta seção é baseada no artigo publicado no blog da Codaqui: [Cloudflare Tunnel: economizando IPv4 ao expor serviços em VMs](https://codaqui.dev/blog/2025/08/22/cloudflare-tunnel-economizando-ipv4-ao-expor-servicos-em-vms) [7.2](#ref-7-2)
 
 **O problema:**
 
@@ -431,7 +431,7 @@ Internet residencial tipicamente não oferece IPv4 fixo. Mesmo que ofereça, abr
 
 **A inspiração teórica: o modelo Zero Trust**
 
-O Zero Trust é um modelo de segurança cunhado por John Kindervag na Forrester Research em 2010 e popularizado pelo paper *BeyondCorp* do Google (2014). A premissa central: **nenhuma rede deve ser considerada confiável por padrão** — nem a rede interna da organização. Cada acesso deve ser verificado, independentemente de onde o request se originou. [[#^ref-7-3|[7.3]]]
+O Zero Trust é um modelo de segurança cunhado por John Kindervag na Forrester Research em 2010 e popularizado pelo paper *BeyondCorp* do Google (2014). A premissa central: **nenhuma rede deve ser considerada confiável por padrão** — nem a rede interna da organização. Cada acesso deve ser verificado, independentemente de onde o request se originou. [7.3](#ref-7-3)
 
 O Cloudflare Tunnel aplica essa filosofia de forma prática: ao invés de abrir portas para o mundo e confiar em quem entra, o Pi *se conecta* à Cloudflare — e apenas tráfego autorizado pela Cloudflare chega até ele.
 
@@ -452,7 +452,7 @@ cloudflared (daemon no Pi)
 backend-codaqui:3002
 ```
 
-Ninguém acessa o Pi diretamente. Todo tráfego passa pelo edge da Cloudflare, que é responsável por TLS e proteção DDoS. Rate limiting e regras de acesso adicionais podem ser configurados separadamente via Cloudflare Rules. [[#^ref-7-1|[7.1]]]
+Ninguém acessa o Pi diretamente. Todo tráfego passa pelo edge da Cloudflare, que é responsável por TLS e proteção DDoS. Rate limiting e regras de acesso adicionais podem ser configurados separadamente via Cloudflare Rules. [7.1](#ref-7-1)
 
 Do ponto de vista da rede doméstica: nenhuma porta aberta, nenhum IP público necessário. O Pi é completamente invisível na internet — exceto pelo que você configura explicitamente no ingress do tunnel.
 
@@ -534,7 +534,7 @@ Rodamos `podman compose` na linha de comando, SSH no Pi, `podman logs`, mais SSH
 
 **O que é o Coolify:**
 
-Coolify é uma plataforma open-source e auto-hospedável que funciona como alternativa ao Heroku, Netlify e Vercel — mas rodando no seu próprio hardware. A proposta central: **a ergonomia da nuvem com o controle do self-hosting**. [[#^ref-8-1|[8.1]]]
+Coolify é uma plataforma open-source e auto-hospedável que funciona como alternativa ao Heroku, Netlify e Vercel — mas rodando no seu próprio hardware. A proposta central: **a ergonomia da nuvem com o controle do self-hosting**. [8.1](#ref-8-1)
 
 > "Imagine having the ease of a cloud but with your own servers. That is Coolify." — documentação oficial
 
@@ -582,7 +582,7 @@ O Coolify não substitui o `compose.prod.yaml` — ele *orquestra* a execução 
 
 **Filosofia: PaaS open source como categoria**
 
-O Coolify representa uma tendência mais ampla: a repatriação das ferramentas de plataforma para o domínio do software livre. Alternativas proprietárias (Heroku, Render, Railway) cobram pela abstração. O Coolify oferece a mesma abstração sem o custo de lock-in, alinhado ao princípio de que infraestrutura de plataforma também pode ser um bem comum. [[#^ref-8-1|[8.1]]]
+O Coolify representa uma tendência mais ampla: a repatriação das ferramentas de plataforma para o domínio do software livre. Alternativas proprietárias (Heroku, Render, Railway) cobram pela abstração. O Coolify oferece a mesma abstração sem o custo de lock-in, alinhado ao princípio de que infraestrutura de plataforma também pode ser um bem comum. [8.1](#ref-8-1)
 
 ---
 
@@ -719,39 +719,39 @@ Se você hospedar algo usando essa stack — ou encontrar algo para melhorar —
 
 ### Bloco 2 — O que é Self-Hosting? História e Filosofia
 
-**[2.1]** Amazon Web Services. (2025). *Amazon EC2 On-Demand Pricing*. https://aws.amazon.com/ec2/pricing/on-demand/ — Para histórico de mudanças de preço: https://cloudprice.net/ ^ref-2-1
+**[2.1]** Amazon Web Services. (2025). *Amazon EC2 On-Demand Pricing*. https://aws.amazon.com/ec2/pricing/on-demand/ — Para histórico de mudanças de preço: https://cloudprice.net/<span id="ref-2-1"></span>
 
-**[2.2]** Brasil. Lei nº 13.709, de 14 de agosto de 2018. *Lei Geral de Proteção de Dados Pessoais (LGPD)*. Diário Oficial da União. https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm — European Parliament & Council. (2016). *Regulation (EU) 2016/679 — General Data Protection Regulation (GDPR)*. Official Journal of the EU. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679 ^ref-2-2
+**[2.2]** Brasil. Lei nº 13.709, de 14 de agosto de 2018. *Lei Geral de Proteção de Dados Pessoais (LGPD)*. Diário Oficial da União. https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm — European Parliament & Council. (2016). *Regulation (EU) 2016/679 — General Data Protection Regulation (GDPR)*. Official Journal of the EU. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679<span id="ref-2-2"></span>
 
-**[2.3]** Mell, P., & Grance, T. (2011). *The NIST Definition of Cloud Computing (SP 800-145)*. National Institute of Standards and Technology. https://doi.org/10.6028/NIST.SP.800-145 ^ref-2-3
+**[2.3]** Mell, P., & Grance, T. (2011). *The NIST Definition of Cloud Computing (SP 800-145)*. National Institute of Standards and Technology. https://doi.org/10.6028/NIST.SP.800-145<span id="ref-2-3"></span>
 
 ### Bloco 3 — A Economia do Self-Hosting
 
-**[3.1]** Hansson, D. H. (2022). *Why we're leaving the cloud*. HEY World. https://world.hey.com/dhh/why-we-re-leaving-the-cloud-654b47e0 ^ref-3-1
+**[3.1]** Hansson, D. H. (2022). *Why we're leaving the cloud*. HEY World. https://world.hey.com/dhh/why-we-re-leaving-the-cloud-654b47e0<span id="ref-3-1"></span>
 
-**[3.2]** Wang, S., Casado, M. (2021). *The Cost of Cloud, a Trillion Dollar Paradox*. Andreessen Horowitz (a16z). https://a16z.com/the-cost-of-cloud-a-trillion-dollar-paradox/ ^ref-3-2
+**[3.2]** Wang, S., Casado, M. (2021). *The Cost of Cloud, a Trillion Dollar Paradox*. Andreessen Horowitz (a16z). https://a16z.com/the-cost-of-cloud-a-trillion-dollar-paradox/<span id="ref-3-2"></span>
 
 ### Bloco 4 — A Stack da Codaqui
 
-**[4.1]** Myśliwiec, K. (2017). *NestJS — A progressive Node.js framework*. https://nestjs.com/ | GitHub: https://github.com/nestjs/nest ^ref-4-1
+**[4.1]** Myśliwiec, K. (2017). *NestJS — A progressive Node.js framework*. https://nestjs.com/ | GitHub: https://github.com/nestjs/nest<span id="ref-4-1"></span>
 
-**[4.2]** Heon, D., & contributors. (2018–2025). *Podman: A daemonless container engine for OCI containers*. Red Hat / containers community. https://podman.io/ | GitHub: https://github.com/containers/podman ^ref-4-2
+**[4.2]** Heon, D., & contributors. (2018–2025). *Podman: A daemonless container engine for OCI containers*. Red Hat / containers community. https://podman.io/ | GitHub: https://github.com/containers/podman<span id="ref-4-2"></span>
 
 ### Bloco 6 — Do x86 para ARM64
 
-**[6.1]** Docker Inc. (2025). *Docker Buildx — Build multi-platform images*. Docker Documentation. https://docs.docker.com/build/building/multi-platform/ — QEMU Project. (2025). *QEMU — Open source processor emulator and virtualizer*. https://www.qemu.org/ ^ref-6-1
+**[6.1]** Docker Inc. (2025). *Docker Buildx — Build multi-platform images*. Docker Documentation. https://docs.docker.com/build/building/multi-platform/ — QEMU Project. (2025). *QEMU — Open source processor emulator and virtualizer*. https://www.qemu.org/<span id="ref-6-1"></span>
 
 ### Bloco 7 — Cloudflare Tunnel
 
-**[7.1]** Cloudflare. (2025). *What is Cloudflare Tunnel?* Cloudflare Developers. https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/ | cloudflare/cloudflared (GitHub): https://github.com/cloudflare/cloudflared ^ref-7-1
+**[7.1]** Cloudflare. (2025). *What is Cloudflare Tunnel?* Cloudflare Developers. https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/ | cloudflare/cloudflared (GitHub): https://github.com/cloudflare/cloudflared<span id="ref-7-1"></span>
 
-**[7.2]** Menezes, E. (2025). *Cloudflare Tunnel: economizando IPv4 ao expor serviços em VMs*. Blog Codaqui. https://codaqui.dev/blog/2025/08/22/cloudflare-tunnel-economizando-ipv4-ao-expor-servicos-em-vms ^ref-7-2
+**[7.2]** Menezes, E. (2025). *Cloudflare Tunnel: economizando IPv4 ao expor serviços em VMs*. Blog Codaqui. https://codaqui.dev/blog/2025/08/22/cloudflare-tunnel-economizando-ipv4-ao-expor-servicos-em-vms<span id="ref-7-2"></span>
 
-**[7.3]** Ward, B. S., Beyer, B., Lahanas, Y., & Zangrandi, A. (2014). *BeyondCorp: A New Approach to Enterprise Security*. USENIX ;login:. https://research.google/pubs/beyondcorp-a-new-approach-to-enterprise-security/ — Kindervag, J. (2010). *Build Security Into Your Network's DNA: The Zero Trust Network Architecture*. Forrester Research. ^ref-7-3
+**[7.3]** Ward, B. S., Beyer, B., Lahanas, Y., & Zangrandi, A. (2014). *BeyondCorp: A New Approach to Enterprise Security*. USENIX ;login:. https://research.google/pubs/beyondcorp-a-new-approach-to-enterprise-security/ — Kindervag, J. (2010). *Build Security Into Your Network's DNA: The Zero Trust Network Architecture*. Forrester Research.<span id="ref-7-3"></span>
 
 ### Bloco 8 — Coolify
 
-**[8.1]** Bacsai, A. (2023–2025). *Coolify: An open-source & self-hostable Heroku / Netlify / Vercel alternative*. Coollabs.io. https://coolify.io/ | GitHub: https://github.com/coollabsio/coolify ^ref-8-1
+**[8.1]** Bacsai, A. (2023–2025). *Coolify: An open-source & self-hostable Heroku / Netlify / Vercel alternative*. Coollabs.io. https://coolify.io/ | GitHub: https://github.com/coollabsio/coolify<span id="ref-8-1"></span>
 
 ### Referências complementares
 

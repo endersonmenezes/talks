@@ -1,14 +1,14 @@
 ---
 title: "XXII Ciclo de Estudos Noturno — UniCV Maringá"
 type: talk
-status: active
+status: done
 area: personal
 tags:
   - kind/talk
   - area/personal
-  - status/active
+  - status/done
 created: 2026-05-26
-updated: 2026-09-08
+updated: 2026-12-28
 source: "https://www.sympla.com.br/evento/xxii-ciclo-de-estudos-noturno-inscricoes-encerradas/3329894"
 event:
   name: "XXII Ciclo de Estudos Noturno — UniCV Maringá"

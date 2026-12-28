@@ -31,7 +31,7 @@ flowchart LR
 > 📁 Arquivos prontos para os labs: `encontro1-files/`
 > Inclui `compose.yaml`, `Containerfile`, `Makefile`, `requirements.txt` e `src/ingest.py`.
 ---
-← [[note_devops_mlops_eng_dados|Voltar ao Índice]] | Próximo → [[note_class_02|Encontro 2]]
+← [Voltar ao Índice](note_devops_mlops_eng_dados.md) | Próximo → [Encontro 2](note_class_02.md)
 # Encontro 1 — Fundamentos DevOps para Engenharia de Dados (~10h)
 
 ## Objetivo do Encontro
@@ -142,7 +142,7 @@ Não basta salvar o código; o histórico precisa ser legível e acionar automa�
 - Nygard, "Documenting Architecture Decisions" (2011) — <https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions>
 - MADR: <https://adr.github.io/madr/>
 
-> 💡 **Nota:** ADRs são parte da avaliação. O projeto incremental deve conter pelo menos 3 ADRs documentando decisões técnicas (ver [[note_evaluation|Método de Avaliação]]).
+> 💡 **Nota:** ADRs são parte da avaliação. O projeto incremental deve conter pelo menos 3 ADRs documentando decisões técnicas (ver [Método de Avaliação](note_evaluation.md)).
 
 ---
 # Artefatos-base do Encontro

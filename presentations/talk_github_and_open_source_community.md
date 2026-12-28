@@ -8,7 +8,7 @@ tags:
   - area/personal
   - status/active
 created: 2026-03-23
-updated: 2026-03-25
+updated: 2026-12-28
 source:
 ---
 ## Resumo
@@ -46,7 +46,7 @@ O ouvinte deve sair entendendo **por que** o Open Source funciona (teoria), **o 
 Resposta: todos. Android, Linux, Python, Node.js, VSCode, Firefox, o kernel que roda nos servidores que entregam o conteúdo de vocês — tudo open source.
 
 > *Citação de abertura:*
-> "Vale a pena, no entanto, dedicar algumas páginas a explicar por que, e sob quais condições, a produção colaborativa baseada em bens comuns, e a produção social de forma mais geral, não são apenas sustentáveis, mas também formas eficientes de organizar a produção de informação." — **Yochai Benkler**, *The Wealth of Networks* (2006) [[#^ref-1-1|[1.1]]]
+> "Vale a pena, no entanto, dedicar algumas páginas a explicar por que, e sob quais condições, a produção colaborativa baseada em bens comuns, e a produção social de forma mais geral, não são apenas sustentáveis, mas também formas eficientes de organizar a produção de informação." — **Yochai Benkler**, *The Wealth of Networks* (2006) [1.1](#ref-1-1)
 
 ---
 ### Bloco 2 — O que é Open Source? História e Filosofia
@@ -55,7 +55,7 @@ Resposta: todos. Android, Linux, Python, Node.js, VSCode, Firefox, o kernel que 
 
 **1983/1985 — GNU Project e Manifesto (Richard Stallman)**
 
-Em **27 de setembro de 1983**, Stallman anuncia o GNU Project via Usenet. Em **março de 1985**, publica o *GNU Manifesto* na *Dr. Dobb's Journal*. Por meio do GNU Project e da Free Software Foundation (FSF, fundada em 1985), Stallman formaliza as quatro liberdades fundamentais do software livre — numeradas de 0 a 3: [[#^ref-2-1|[2.1]]]
+Em **27 de setembro de 1983**, Stallman anuncia o GNU Project via Usenet. Em **março de 1985**, publica o *GNU Manifesto* na *Dr. Dobb's Journal*. Por meio do GNU Project e da Free Software Foundation (FSF, fundada em 1985), Stallman formaliza as quatro liberdades fundamentais do software livre — numeradas de 0 a 3: [2.1](#ref-2-1)
 
 0. Liberdade de executar o programa para qualquer propósito
 1. Liberdade de estudar e modificar o código-fonte
@@ -82,14 +82,14 @@ A Open Source Initiative (OSI) é co-fundada dias depois por **Eric S. Raymond e
 
 A adoção do termo foi rápida, com apoio inicial de figuras da comunidade, como Linus Torvalds, e da Cúpula de Software Livre de abril de 1998, que contou com a presença de muitas personalidades importantes, incluindo os fundadores do sendmail, Perl, Python, Apache e representantes da IETF e do Consórcio de Software da Internet.
 
-Em 7 de abril de 1998, Tim O'Reilly realizou uma reunião com os principais líderes da área. Anunciada previamente como a primeira "Freeware Summit", em 14 de abril já era conhecida como a primeira "Open Source Summit". [[#^ref-2-2|[2.2]]]
+Em 7 de abril de 1998, Tim O'Reilly realizou uma reunião com os principais líderes da área. Anunciada previamente como a primeira "Freeware Summit", em 14 de abril já era conhecida como a primeira "Open Source Summit". [2.2](#ref-2-2)
 
-> *Fonte:* Peterson, C. (2018). "How I coined the term 'open source'". *Opensource.com*. [[#^ref-2-2|[2.2]]]
+> *Fonte:* Peterson, C. (2018). "How I coined the term 'open source'". *Opensource.com*. [2.2](#ref-2-2)
 
 **Definição formal (OSI):**
 Software é Open Source quando sua licença garante acesso ao código-fonte, permite modificação e redistribuição. Hoje, a OSI aprova mais de 100 licenças (MIT, Apache 2.0, GPL, LGPL, Mozilla, etc.).
 
-> *Dado:* 96% dos codebases comerciais auditados contêm componentes open source (Synopsys OSSRA Report, 2024). O relatório analisa codebases durante processos de fusões e aquisições — um recorte representativo do software empresarial em produção. [[#^ref-2-3|[2.3]]]
+> *Dado:* 96% dos codebases comerciais auditados contêm componentes open source (Synopsys OSSRA Report, 2024). O relatório analisa codebases durante processos de fusões e aquisições — um recorte representativo do software empresarial em produção. [2.3](#ref-2-3)
 
 ---
 
@@ -109,11 +109,11 @@ Raymond usou essa metáfora para descrever dois modelos completamente distintos 
 | Desenvolvimento fechado, controlado | Desenvolvimento aberto, caótico |
 | Ex.: primeiros softwares proprietários | Ex.: Linux, Mozilla |
 
-A tese central de Raymond: *"Given enough eyeballs, all bugs are shallow"* — batizada de **Lei de Linus**. [[#^ref-3-1|[3.1]]]
+A tese central de Raymond: *"Given enough eyeballs, all bugs are shallow"* — batizada de **Lei de Linus**. [3.1](#ref-3-1)
 
 **Implicação:** o modelo distribuído não é apenas mais democrático, é mais eficiente para certos tipos de problemas (software com muitos contribuidores potenciais).
 
-> *Referência acadêmica:* Raymond, E. S. (1999). *The Cathedral and the Bazaar*. O'Reilly Media. ISBN 978-0596001087. [[#^ref-3-1|[3.1]]]
+> *Referência acadêmica:* Raymond, E. S. (1999). *The Cathedral and the Bazaar*. O'Reilly Media. ISBN 978-0596001087. [3.1](#ref-3-1)
 
 ---
 ### Bloco 4 — A Ciência da Contribuição: Por que as pessoas contribuem?
@@ -123,7 +123,7 @@ A tese central de Raymond: *"Given enough eyeballs, all bugs are shallow"* — b
 Aqui chegamos no coração acadêmico desta palestra — e, pra mim, a parte mais fascinante. Pesquisadores se perguntaram: por que alguém cederia seu tempo e expertise gratuitamente? A resposta vai surpreender vocês.
 
 **Lakhani & Wolf (2005) — O estudo mais citado sobre motivação em OSS**
-Pesquisa com 684 desenvolvedores open source em 287 projetos. Resultado: [[#^ref-4-1|[4.1]]]
+Pesquisa com 684 desenvolvedores open source em 287 projetos. Resultado: [4.1](#ref-4-1)
 
 | Motivação | % dos contribuidores |
 |---|---|
@@ -135,12 +135,12 @@ Pesquisa com 684 desenvolvedores open source em 287 projetos. Resultado: [[#^ref
 | Remuneração direta | 14,5% |
 
 > *"The most important motivation factor for open source developers is intellectual stimulation."*
-> — Lakhani & Wolf, 2005, p. 12 [[#^ref-4-1|[4.1]]]
+> — Lakhani & Wolf, 2005, p. 12 [4.1](#ref-4-1)
 
 **Conclusão:** A maioria dos contribuidores é movida por motivações **intrínsecas** (prazer, aprendizado, identidade) mais do que extrínsecas (dinheiro, emprego). Isso tem implicações profundas para como projetos devem tratar sua comunidade.
 
 **von Krogh, Spaeth & Lakhani (2003)**
-Estudo sobre como novos contribuidores entram em projetos OSS. Identificaram o processo de *"joining script"* — uma sequência de tarefas menores e progressivamente complexas que integra novos membros. Projetos saudáveis têm onboarding estruturado, mesmo que informal. [[#^ref-4-2|[4.2]]]
+Estudo sobre como novos contribuidores entram em projetos OSS. Identificaram o processo de *"joining script"* — uma sequência de tarefas menores e progressivamente complexas que integra novos membros. Projetos saudáveis têm onboarding estruturado, mesmo que informal. [4.2](#ref-4-2)
 
 ---
 ### Bloco 5 — Peer Production e Bens Comuns Digitais
@@ -152,7 +152,7 @@ Estudo sobre como novos contribuidores entram em projetos OSS. Identificaram o p
 O professor de Direito de Harvard propôs que o open source representa uma **terceira forma de produção**, distinta do mercado (preços) e da hierarquia (ordens):
 
 > *"In this paper I explain why we are beginning to see the emergence of a new, third mode of production, in the digitally networked environment, a mode I call commons-based peer production."*
-> — Benkler, Y. (2002). Coase's Penguin, or, Linux and The Nature of the Firm. [[#^ref-5-1|[5.1]]]
+> — Benkler, Y. (2002). Coase's Penguin, or, Linux and The Nature of the Firm. [5.1](#ref-5-1)
 
 O nome vem de Ronald Coase (Prêmio Nobel de Economia, 1991): Coase explicou por que firmas existem (reduzem custos de transação). Benkler inverte a pergunta — por que o Linux, feito fora de firmas, é tão bem-sucedido?
 
@@ -170,7 +170,7 @@ Se Hardin estivesse certo, o Linux deveria ter implodido em anos. Por que algué
 
 Ostrom (Nobel de Ciências Econômicas, 2009 — compartilhado com Oliver Williamson) foi quem **derrubou empiricamente** essa tese. Ela estudou centenas de casos reais de comunidades que gerenciam bens comuns com sucesso — sem privatização, sem Estado. Demonstrou que a tragédia não é inevitável: comunidades são capazes de se auto-governar de forma sustentável — uma terceira via completamente ignorada por Hardin.
 
-Seus **8 princípios de governança de comuns** se aplicam perfeitamente a projetos OSS: [[#^ref-5-2|[5.2]]]
+Seus **8 princípios de governança de comuns** se aplicam perfeitamente a projetos OSS: [5.2](#ref-5-2)
 1. Limites claros (quem é membro da comunidade)
 2. Regras adaptadas ao contexto local
 3. Participação nas decisões coletivas
@@ -188,19 +188,19 @@ Seus **8 princípios de governança de comuns** se aplicam perfeitamente a proje
 **Lerner & Tirole (2002) — O paper econômico seminal**
 Dois economistas de peso — Josh Lerner (Harvard) e Jean Tirole (Nobel 2014) — resolveram analisar o Open Source com as ferramentas da teoria dos jogos e da economia da informação. A pergunta deles era basicamente: *isso faz algum sentido econômico?*
 
-Conclusão principal: desenvolvedores investem em OSS porque sinalizam qualidade ao mercado de trabalho. Contribuir é um **mecanismo de reputação** — código público funciona como portfólio verificável. [[#^ref-6-1|[6.1]]]
+Conclusão principal: desenvolvedores investem em OSS porque sinalizam qualidade ao mercado de trabalho. Contribuir é um **mecanismo de reputação** — código público funciona como portfólio verificável. [6.1](#ref-6-1)
 
 > *"The open source movement has been a puzzle for economists. How is it possible for programmers to voluntarily provide a public good?"*
-> — Lerner & Tirole, 2002 [[#^ref-6-1|[6.1]]]
+> — Lerner & Tirole, 2002 [6.1](#ref-6-1)
 
 **Hoffmann, Nagle & Zhou (2024) — O valor do Open Source**
-Pesquisa de Harvard quantificou o valor do open source pela primeira vez em escala: [[#^ref-6-2|[6.2]]]
+Pesquisa de Harvard quantificou o valor do open source pela primeira vez em escala: [6.2](#ref-6-2)
 - O custo para recriar apenas as dependências de código aberto usadas em produção seria de **$8,8 trilhões de dólares**
 - O custo de criação pelo lado da oferta (o que custaria pagar para produzir esse código) é de apenas **~$4,15 bilhões** — uma alavancagem superior a **2.000× em relação ao valor gerado**
 - Aproximadamente 5% dos desenvolvedores geram ~96% do valor do lado da demanda (concentração extrema, consistente com distribuição de Pareto)
 
 **Modelos de negócio em OSS (Fitzgerald, 2006 — OSS 2.0)**
-Brian Fitzgerald documentou a transição do OSS "puramente voluntário" para o "OSS comercial" (OSS 2.0): [[#^ref-6-3|[6.3]]]
+Brian Fitzgerald documentou a transição do OSS "puramente voluntário" para o "OSS comercial" (OSS 2.0): [6.3](#ref-6-3)
 
 | Modelo | Exemplos |
 |---|---|
@@ -217,22 +217,22 @@ Brian Fitzgerald documentou a transição do OSS "puramente voluntário" para o 
 > *Slides: dados do Octoverse + modelo pull request*
 
 **Dabbish et al. (2012) — Social Coding in GitHub**
-Pesquisadores de Carnegie Mellon foram os primeiros a estudar GitHub como fenômeno social. Descobriram que a transparência radical do GitHub (histórico público, forks visíveis, stars, follows) cria sinais sociais que influenciam decisões técnicas: [[#^ref-7-1|[7.1]]]
+Pesquisadores de Carnegie Mellon foram os primeiros a estudar GitHub como fenômeno social. Descobriram que a transparência radical do GitHub (histórico público, forks visíveis, stars, follows) cria sinais sociais que influenciam decisões técnicas: [7.1](#ref-7-1)
 
 - Desenvolvedores **seguem** outros para descobrir projetos interessantes
 - **Stars** funcionam como curadoria coletiva de qualidade
 - **Forks** revelam o gráfico de interesse e especialização da comunidade
 
 > *"GitHub creates a transparent record of developer activity that serves both as a portfolio and a social network."*
-> — Dabbish et al., CSCW 2012 [[#^ref-7-1|[7.1]]]
+> — Dabbish et al., CSCW 2012 [7.1](#ref-7-1)
 
 **O modelo Pull Request (Gousios et al., 2014)**
-Pesquisa analisando dados de **291 projetos no GitHub** sobre o modelo pull-based de desenvolvimento. Achados: [[#^ref-7-2|[7.2]]]
+Pesquisa analisando dados de **291 projetos no GitHub** sobre o modelo pull-based de desenvolvimento. Achados: [7.2](#ref-7-2)
 - PRs pequenos têm maior taxa de aceitação
 - Histórico de contribuições anteriores aumenta significativamente a confiança dos maintainers
 - Comunicação no PR é parte do trabalho — não overhead
 
-**GitHub em Números (Octoverse 2025):** [[#^ref-7-3|[7.3]]]
+**GitHub em Números (Octoverse 2025):** [7.3](#ref-7-3)
 - **180 milhões+** de desenvolvedores na plataforma
 - **630 milhões** de repositórios totais
 - **43,2 milhões** de pull requests mergeados por mês (+23% YoY)
@@ -254,7 +254,7 @@ Pesquisa analisando dados de **291 projetos no GitHub** sobre o modelo pull-base
 - Microsoft comprou o GitHub em 2018 por $7,5 bilhões — sinal do valor estratégico
 
 **InnerSource (Stol & Fitzgerald, 2015)**
-Aplicação dos princípios do Open Source dentro de organizações privadas: [[#^ref-8-1|[8.1]]]
+Aplicação dos princípios do Open Source dentro de organizações privadas: [8.1](#ref-8-1)
 - Transparência interna de código
 - Pull requests entre equipes
 - Documentação como cidadã de primeira classe
@@ -262,11 +262,11 @@ Aplicação dos princípios do Open Source dentro de organizações privadas: [[
 
 **Desafio atual — Sustentabilidade:**
 
-Em dezembro de 2021, o mundo da tecnologia levou um susto. Uma vulnerabilidade crítica foi descoberta no **Apache Log4j** — uma biblioteca Java de logging usada em literalmente bilhões de dispositivos: servidores da Apple, Amazon, Cloudflare, sistemas industriais, até servidores de Minecraft. A falha, batizada de **Log4Shell** (CVE-2021-44228), permitia execução remota de código — o pior tipo de vulnerabilidade possível. [[#^ref-8-2|[8.2]]]
+Em dezembro de 2021, o mundo da tecnologia levou um susto. Uma vulnerabilidade crítica foi descoberta no **Apache Log4j** — uma biblioteca Java de logging usada em literalmente bilhões de dispositivos: servidores da Apple, Amazon, Cloudflare, sistemas industriais, até servidores de Minecraft. A falha, batizada de **Log4Shell** (CVE-2021-44228), permitia execução remota de código — o pior tipo de vulnerabilidade possível. [8.2](#ref-8-2)
 
 A pergunta que o mundo fez foi: *quem mantinha essa biblioteca crítica?* A resposta foi constrangedora — um punhado de voluntários, sem remuneração, em seu tempo livre.
 
-Mas não foi só isso. Em março de 2025, um ataque de cadeia de suprimentos comprometeu a **GitHub Action `tj-actions/changed-files`** — usada em dezenas de milhares de repositórios. O atacante modificou a action para vazar segredos de CI (tokens, credenciais de produção) de qualquer repositório que a executasse. Mais uma vez: uma peça de infraestrutura crítica mantida por voluntários, sem modelo de financiamento sustentável. [[#^ref-8-3|[8.3]]]
+Mas não foi só isso. Em março de 2025, um ataque de cadeia de suprimentos comprometeu a **GitHub Action `tj-actions/changed-files`** — usada em dezenas de milhares de repositórios. O atacante modificou a action para vazar segredos de CI (tokens, credenciais de produção) de qualquer repositório que a executasse. Mais uma vez: uma peça de infraestrutura crítica mantida por voluntários, sem modelo de financiamento sustentável. [8.3](#ref-8-3)
 
 Esses casos expõem a mesma vulnerabilidade sistêmica: **infraestrutura crítica global sendo mantida por voluntários sobrecarregados**. A comunidade debate como resolver isso com iniciativas como **Open Collective**, **GitHub Sponsors**, **Tidelift** e o **Sovereign Tech Fund** (governo alemão) — mas ainda estamos longe de uma solução estrutural.
 
@@ -294,7 +294,7 @@ Outros exemplos notáveis:
 
 **Cientistas e pesquisadores**
 
-O GitHub se tornou infraestrutura de pesquisa. [[#^ref-9-1|[9.1]]] Exemplos:
+O GitHub se tornou infraestrutura de pesquisa. [9.1](#ref-9-1) Exemplos:
 - **Jupyter Notebooks públicos** — milhões de notebooks `.ipynb` estão hospedados no GitHub, tornando pesquisas reproduzíveis. O GitHub renderiza notebooks Jupyter diretamente no navegador desde 2015
 - **Papers With Code** ([paperswithcode.com](https://paperswithcode.com)) — plataforma que vincula artigos acadêmicos aos seus repositórios de código no GitHub, promovendo reprodutibilidade
 - **COVID-19**: durante a pandemia, repositórios como [`CSSEGISandData/COVID-19`](https://github.com/CSSEGISandData/COVID-19) (Johns Hopkins University) se tornaram fontes primárias de dados globais, com contribuições de pesquisadores de dezenas de países
@@ -350,7 +350,7 @@ A tradução de documentação técnica é uma das formas mais acessíveis de co
 
 **O que é o Hacktoberfest?**
 
-O Hacktoberfest é o maior evento anual de incentivo à contribuição open source do mundo. Criado pela **DigitalOcean em 2013**, em parceria com o GitHub, o evento acontece todo mês de **outubro** e convida pessoas a fazerem pull requests em repositórios open source em troca de reconhecimento e brindes. [[#^ref-9-2|[9.2]]]
+O Hacktoberfest é o maior evento anual de incentivo à contribuição open source do mundo. Criado pela **DigitalOcean em 2013**, em parceria com o GitHub, o evento acontece todo mês de **outubro** e convida pessoas a fazerem pull requests em repositórios open source em troca de reconhecimento e brindes. [9.2](#ref-9-2)
 
 **Breve histórico:**
 
@@ -414,14 +414,14 @@ Mais do que o Firefox, a Mozilla é uma das comunidades open source mais diversa
 - Contribuir com a CC envolve advocacy, tradução de licenças para contextos legais locais e educação sobre direitos autorais
 
 **The Turing Way**
-- Projeto do [Alan Turing Institute](https://www.turing.ac.uk/) (Reino Unido) — um guia aberto e colaborativo sobre ciência de dados reproduzível, ética e colaboração [[#^ref-9-3|[9.3]]]
+- Projeto do [Alan Turing Institute](https://www.turing.ac.uk/) (Reino Unido) — um guia aberto e colaborativo sobre ciência de dados reproduzível, ética e colaboração [9.3](#ref-9-3)
 - Repositório: [`the-turing-way/the-turing-way`](https://github.com/the-turing-way/the-turing-way)
 - Destacado pela comunidade **extremamente inclusiva**: contribuições incluem escrita, ilustrações, tradução, e até revisão de linguagem inclusiva
 - Realiza *Book Dashes* — sprints presenciais e remotos onde pessoas de qualquer background contribuem
 - É frequentemente citado como modelo de governança comunitária saudável em projetos open source
 
 **CHAOSS (Community Health Analytics in Open Source Software)**
-- Projeto da Linux Foundation que desenvolve **métricas para avaliar a saúde de comunidades open source** [[#^ref-9-4|[9.4]]]
+- Projeto da Linux Foundation que desenvolve **métricas para avaliar a saúde de comunidades open source** [9.4](#ref-9-4)
 - Site: [chaoss.community](https://chaoss.community/)
 - Contribuições incluem definir métricas, escrever documentação, participar de grupos de trabalho — trabalho essencialmente não-técnico
 - As métricas CHAOSS são usadas por projetos como Kubernetes, GNOME e Mozilla para avaliar diversidade, inclusão e sustentabilidade de suas comunidades
@@ -434,7 +434,7 @@ Mais do que o Firefox, a Mozilla é uma das comunidades open source mais diversa
 
 **Brasil no GitHub — Panorama**
 
-O Brasil é consistentemente uma das maiores comunidades de desenvolvedores no GitHub. Segundo o **GitHub Octoverse 2025** [[#^ref-9-5c|[9.5c]]], o Brasil ocupava a **3ª posição** no ranking de países com mais desenvolvedores na plataforma, atrás apenas de Estados Unidos, Índia e China. No Octoverse 2024 o Brasil aparece entre a 4ª e 5ª posição [[#^ref-9-5b|[9.5b]]].
+O Brasil é consistentemente uma das maiores comunidades de desenvolvedores no GitHub. Segundo o **GitHub Octoverse 2025** [9.5c](#ref-9-5c), o Brasil ocupava a **3ª posição** no ranking de países com mais desenvolvedores na plataforma, atrás apenas de Estados Unidos, Índia e China. No Octoverse 2024 o Brasil aparece entre a 4ª e 5ª posição [9.5b](#ref-9-5b).
 
 ![Imagem com Projeção para 2030](https://github.blog/wp-content/uploads/2025/10/octoverse-2025-projecting-the-top-developer-populations-2030.png?w=768)
 
@@ -474,7 +474,7 @@ O Brasil é consistentemente uma das maiores comunidades de desenvolvedores no G
 
 > *Slides: logo da Codaqui + timeline visual + lista de projetos*
 
-Você está aqui hoje por causa do **DevParaná** — uma comunidade que conecta desenvolvedores por todo o estado. Mas talvez você ainda não saiba que o DevParaná é uma das comunidades sob o guarda-chuva de algo maior: a **Codaqui**. [[#^ref-9-6|[9.6]]] Em outras palavras, ao participar deste evento, você já faz parte dessa história. E a história merece ser contada.
+Você está aqui hoje por causa do **DevParaná** — uma comunidade que conecta desenvolvedores por todo o estado. Mas talvez você ainda não saiba que o DevParaná é uma das comunidades sob o guarda-chuva de algo maior: a **Codaqui**. [9.6](#ref-9-6) Em outras palavras, ao participar deste evento, você já faz parte dessa história. E a história merece ser contada.
 
 **O que é a Codaqui**
 
@@ -530,7 +530,7 @@ Junte-se à Codaqui pelo **Discord** ou **WhatsApp** através de [codaqui.dev/bi
 > *Slides: fluxo visual de contribuição*
 
 **Desmistificando a barreira de entrada:**
-Contribuição ≠ apenas código. Segundo o GitHub Octoverse 2023 [[#^ref-9-5|[9.5]]], as contribuições mais necessárias são frequentemente:
+Contribuição ≠ apenas código. Segundo o GitHub Octoverse 2023 [9.5](#ref-9-5), as contribuições mais necessárias são frequentemente:
 - Documentação e tradução
 - Triagem de issues
 - Revisão de código
@@ -580,8 +580,12 @@ Contribuição ≠ apenas código. Segundo o GitHub Octoverse 2023 [[#^ref-9-5|[
 
 | Data | Evento | Cidade | Link | Slides |
 |------|--------|--------|------|--------|
-| 2026-03-25 | DevParaná na Estrada 2026 | Umuarama / PR | [[2026-03-25_devparana_na_estrada_umuarama]] | — |
-| 2026-03-26 | DevParaná na Estrada 2026 | Cianorte / PR | [[2026-03-26_devparana_na_estrada_cianorte]] | — |
+| 2026-03-25 | DevParaná na Estrada 2026 | Umuarama / PR | [Arquivo](../events/2026-03-25_devparana_na_estrada_umuarama.md) | [Slides](https://docs.google.com/presentation/d/1fWq87ske2XvC9e4X6el5weC81XxcqRmj) |
+| 2026-03-26 | DevParaná na Estrada 2026 | Cianorte / PR | [Arquivo](../events/2026-03-26_devparana_na_estrada_cianorte.md) | — |
+| 2026-05-03 | PySul 2026 | Londrina / PR | [Arquivo](../events/2026-05-03_sul_python.md) | [Slides](https://docs.google.com/presentation/d/1fWq87ske2XvC9e4X6el5weC81XxcqRmj) |
+| 2026-05-30 | NOSS 2026 — Nosso Open Source Summit | Online / Brasil | [Arquivo](../events/2026-05-30_noss_2026.md) | [Slides](https://docs.google.com/presentation/d/17L6HM1ILCcpOqI2UY4zW1H0ZH2dnotyLXiTSEX7GdIQ) |
+| 2026-09-23 | X SECOMP 2026 | Maringá / PR | [Arquivo](../events/2026-09-23_secomp_uem.md) | — |
+| 2026-10-26 | WorkInTech 2026 — The Science Behind Communities | Maringá / PR | [Arquivo](../events/2026-10-26_workintech_science_behind_communities.md) | — |
 
 ---
 
@@ -591,73 +595,73 @@ Contribuição ≠ apenas código. Segundo o GitHub Octoverse 2023 [[#^ref-9-5|[
 
 ### Bloco 1 — Abertura
 
-**[1.1]** Benkler, Y. (2006). *The Wealth of Networks: How Social Production Transforms Markets and Freedom*. Yale University Press. → [Versão online gratuita](http://www.benkler.org/Benkler_Wealth_Of_Networks.pdf) | [Site oficial](https://www.benkler.org/) ^ref-1-1
+**[1.1]** Benkler, Y. (2006). *The Wealth of Networks: How Social Production Transforms Markets and Freedom*. Yale University Press. → [Versão online gratuita](http://www.benkler.org/Benkler_Wealth_Of_Networks.pdf) | [Site oficial](https://www.benkler.org/)<span id="ref-1-1"></span>
 
 ### Bloco 2 — O que é Open Source? História e Filosofia
 
-**[2.1]** Stallman, R. (1983). *Anúncio do GNU Project* (via Usenet, 27 set. 1983). https://www.gnu.org/gnu/initial-announcement.html — Stallman, R. (1985). *The GNU Manifesto*. *Dr. Dobb's Journal*. https://www.gnu.org/gnu/manifesto.html — Free Software Foundation. *The Free Software Definition*. https://www.gnu.org/philosophy/free-sw.pt-br.html | [GNU History](https://www.gnu.org/gnu/gnu-history.pt-br.html) ^ref-2-1
+**[2.1]** Stallman, R. (1983). *Anúncio do GNU Project* (via Usenet, 27 set. 1983). https://www.gnu.org/gnu/initial-announcement.html — Stallman, R. (1985). *The GNU Manifesto*. *Dr. Dobb's Journal*. https://www.gnu.org/gnu/manifesto.html — Free Software Foundation. *The Free Software Definition*. https://www.gnu.org/philosophy/free-sw.pt-br.html | [GNU History](https://www.gnu.org/gnu/gnu-history.pt-br.html)<span id="ref-2-1"></span>
 
-**[2.2]** Peterson, C. (2018). How I coined the term "open source". *Opensource.com*. https://opensource.com/article/18/2/coining-term-open-source-software — O'Reilly, T. (1998). Freeware Summit / Open Source Summit announcement. https://www.oreilly.com/pub/pr/796 ^ref-2-2
+**[2.2]** Peterson, C. (2018). How I coined the term "open source". *Opensource.com*. https://opensource.com/article/18/2/coining-term-open-source-software — O'Reilly, T. (1998). Freeware Summit / Open Source Summit announcement. https://www.oreilly.com/pub/pr/796<span id="ref-2-2"></span>
 
-**[2.3]** Synopsys. (2024). *Open Source Security and Risk Analysis (OSSRA) Report*. https://www.synopsys.com/software-integrity/resources/analyst-reports/open-source-security-risk-analysis.html ^ref-2-3
+**[2.3]** Synopsys. (2024). *Open Source Security and Risk Analysis (OSSRA) Report*. https://www.synopsys.com/software-integrity/resources/analyst-reports/open-source-security-risk-analysis.html<span id="ref-2-3"></span>
 
 ### Bloco 3 — A Catedral e o Bazar
 
-**[3.1]** Raymond, E. S. (1999). *The Cathedral and the Bazaar: Musings on Linux and Open Source by an Accidental Revolutionary*. O'Reilly Media. ISBN 978-0596001087. → [Versão online gratuita](http://www.catb.org/~esr/writings/cathedral-bazaar/) ^ref-3-1
+**[3.1]** Raymond, E. S. (1999). *The Cathedral and the Bazaar: Musings on Linux and Open Source by an Accidental Revolutionary*. O'Reilly Media. ISBN 978-0596001087. → [Versão online gratuita](http://www.catb.org/~esr/writings/cathedral-bazaar/)<span id="ref-3-1"></span>
 
 ### Bloco 4 — A Ciência da Contribuição
 
-**[4.1]** Lakhani, K. R., & Wolf, R. G. (2005). Why Hackers Do What They Do: Understanding Motivation and Effort in Free/Open Source Software Projects. In J. Feller, B. Fitzgerald, S. Hissam, & K. R. Lakhani (Eds.), *Perspectives on Free and Open Source Software* (pp. 3–22). MIT Press. → ISBN: 9780262562270 | [MIT Press](https://mitpress.mit.edu/9780262562270/perspectives-on-free-and-open-source-software/) ^ref-4-1
+**[4.1]** Lakhani, K. R., & Wolf, R. G. (2005). Why Hackers Do What They Do: Understanding Motivation and Effort in Free/Open Source Software Projects. In J. Feller, B. Fitzgerald, S. Hissam, & K. R. Lakhani (Eds.), *Perspectives on Free and Open Source Software* (pp. 3–22). MIT Press. → ISBN: 9780262562270 | [MIT Press](https://mitpress.mit.edu/9780262562270/perspectives-on-free-and-open-source-software/)<span id="ref-4-1"></span>
 
-**[4.2]** von Krogh, G., Spaeth, S., & Lakhani, K. R. (2003). Community, joining, and specialization in open source software innovation. *Research Policy*, 32(7), 1217–1241. https://doi.org/10.1016/S0048-7333(03)00050-7 ^ref-4-2
+**[4.2]** von Krogh, G., Spaeth, S., & Lakhani, K. R. (2003). Community, joining, and specialization in open source software innovation. *Research Policy*, 32(7), 1217–1241. https://doi.org/10.1016/S0048-7333(03)00050-7<span id="ref-4-2"></span>
 
 ### Bloco 5 — Peer Production e Bens Comuns Digitais
 
-**[5.1]** Benkler, Y. (2002). Coase's Penguin, or, Linux and The Nature of the Firm. *Yale Law Journal*, 112(3), 369–446. https://doi.org/10.2307/1562247 → [PDF](https://www.benkler.org/CoasesPenguin.PDF) ^ref-5-1
+**[5.1]** Benkler, Y. (2002). Coase's Penguin, or, Linux and The Nature of the Firm. *Yale Law Journal*, 112(3), 369–446. https://doi.org/10.2307/1562247 → [PDF](https://www.benkler.org/CoasesPenguin.PDF)<span id="ref-5-1"></span>
 
-**[5.2]** Ostrom, E. (1990). *Governing the Commons: The Evolution of Institutions for Collective Action*. Cambridge University Press. [Prêmio Nobel de Economia, 2009] → [Internet Archive](https://archive.org/details/governingcommons0000ostr) | [Nobel Lecture (PDF)](https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf) ^ref-5-2
+**[5.2]** Ostrom, E. (1990). *Governing the Commons: The Evolution of Institutions for Collective Action*. Cambridge University Press. [Prêmio Nobel de Economia, 2009] → [Internet Archive](https://archive.org/details/governingcommons0000ostr) | [Nobel Lecture (PDF)](https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf)<span id="ref-5-2"></span>
 
 ### Bloco 6 — A Economia do Open Source
 
-**[6.1]** Lerner, J., & Tirole, J. (2002). Some Simple Economics of Open Source. *Journal of Industrial Economics*, 50(2), 197–234. https://doi.org/10.1111/1467-6451.00174 → [NBER Working Paper](https://www.nber.org/papers/w7600) ^ref-6-1
+**[6.1]** Lerner, J., & Tirole, J. (2002). Some Simple Economics of Open Source. *Journal of Industrial Economics*, 50(2), 197–234. https://doi.org/10.1111/1467-6451.00174 → [NBER Working Paper](https://www.nber.org/papers/w7600)<span id="ref-6-1"></span>
 
-**[6.2]** Hoffmann, M., Nagle, F., & Zhou, Y. (2024). The Value of Open Source Software. *Harvard Business School Working Paper* 24-038. https://www.hbs.edu/faculty/Pages/item.aspx?num=65230 ^ref-6-2
+**[6.2]** Hoffmann, M., Nagle, F., & Zhou, Y. (2024). The Value of Open Source Software. *Harvard Business School Working Paper* 24-038. https://www.hbs.edu/faculty/Pages/item.aspx?num=65230<span id="ref-6-2"></span>
 
-**[6.3]** Fitzgerald, B. (2006). The Transformation of Open Source Software. *MIS Quarterly*, 30(3), 587–598. https://doi.org/10.2307/25148740 → [PDF livre (autor)](https://www.brian-fitzgerald.com/wp-content/uploads/2013/10/BF-MISQ-OSS-paper.pdf) ^ref-6-3
+**[6.3]** Fitzgerald, B. (2006). The Transformation of Open Source Software. *MIS Quarterly*, 30(3), 587–598. https://doi.org/10.2307/25148740 → [PDF livre (autor)](https://www.brian-fitzgerald.com/wp-content/uploads/2013/10/BF-MISQ-OSS-paper.pdf)<span id="ref-6-3"></span>
 
 ### Bloco 7 — GitHub como Plataforma Social de Desenvolvimento
 
-**[7.1]** Dabbish, L., Stuart, C., Tsay, J., & Herbsleb, J. (2012). Social coding in GitHub: Transparency and collaboration in an open software repository. *Proceedings of CSCW 2012*, 1277–1286. https://doi.org/10.1145/2145204.2145396 ^ref-7-1
+**[7.1]** Dabbish, L., Stuart, C., Tsay, J., & Herbsleb, J. (2012). Social coding in GitHub: Transparency and collaboration in an open software repository. *Proceedings of CSCW 2012*, 1277–1286. https://doi.org/10.1145/2145204.2145396<span id="ref-7-1"></span>
 
-**[7.2]** Gousios, G., Pinzger, M., & van Deursen, A. (2014). Exploring the Pull-based Software Development Model: The Integrator's Perspective. *Proceedings of ICSE 2014*, 345–355. https://doi.org/10.1145/2568225.2568260 → [PDF livre (autor)](https://gousios.org/pub/exploration-pullreqs.pdf) ^ref-7-2
+**[7.2]** Gousios, G., Pinzger, M., & van Deursen, A. (2014). Exploring the Pull-based Software Development Model: The Integrator's Perspective. *Proceedings of ICSE 2014*, 345–355. https://doi.org/10.1145/2568225.2568260 → [PDF livre (autor)](https://gousios.org/pub/exploration-pullreqs.pdf)<span id="ref-7-2"></span>
 
-**[7.3]** GitHub. (2025). *Octoverse 2025: A new developer joins GitHub every second*. https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1 ^ref-7-3
+**[7.3]** GitHub. (2025). *Octoverse 2025: A new developer joins GitHub every second*. https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1<span id="ref-7-3"></span>
 
 ### Bloco 8 — Open Source na Indústria Hoje
 
-**[8.1]** Stol, K. J., & Fitzgerald, B. (2015). Inner Source—Adopting Open Source Development Practices in Organizations: A Tutorial. *IEEE Software*, 32(4), 60–67. https://ieeexplore.ieee.org/document/6809709 | [InnerSource Commons](https://innersourcecommons.org/) ^ref-8-1
+**[8.1]** Stol, K. J., & Fitzgerald, B. (2015). Inner Source—Adopting Open Source Development Practices in Organizations: A Tutorial. *IEEE Software*, 32(4), 60–67. https://ieeexplore.ieee.org/document/6809709 | [InnerSource Commons](https://innersourcecommons.org/)<span id="ref-8-1"></span>
 
-**[8.2]** Apache Software Foundation. (2021). *Apache Log4j Security Vulnerabilities — CVE-2021-44228 (Log4Shell)*. https://logging.apache.org/log4j/2.x/security.html — CISA. (2021). *Alert AA21-356A: Mitigating Log4Shell and Other Log4j-Related Vulnerabilities*. https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-356a ^ref-8-2
+**[8.2]** Apache Software Foundation. (2021). *Apache Log4j Security Vulnerabilities — CVE-2021-44228 (Log4Shell)*. https://logging.apache.org/log4j/2.x/security.html — CISA. (2021). *Alert AA21-356A: Mitigating Log4Shell and Other Log4j-Related Vulnerabilities*. https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-356a<span id="ref-8-2"></span>
 
-**[8.3]** Wiz Research. (2025). *tj-actions/changed-files GitHub Action supply chain attack*. https://www.wiz.io/blog/github-action-tj-actions-changed-files-supply-chain-attack-cve-2025-30066 — StepSecurity. (2025). *Harden Runner Detection: tj-actions/changed-files Action Is Compromised*. https://www.stepsecurity.io/blog/harden-runner-detection-tj-actions-changed-files-action-is-compromised ^ref-8-3
+**[8.3]** Wiz Research. (2025). *tj-actions/changed-files GitHub Action supply chain attack*. https://www.wiz.io/blog/github-action-tj-actions-changed-files-supply-chain-attack-cve-2025-30066 — StepSecurity. (2025). *Harden Runner Detection: tj-actions/changed-files Action Is Compromised*. https://www.stepsecurity.io/blog/harden-runner-detection-tj-actions-changed-files-action-is-compromised<span id="ref-8-3"></span>
 
 ### Bloco 9 — GitHub para Não-Programadores
 
-**[9.1]** Perkel, J. M. (2016). Democratic databases: science on GitHub. *Nature*, 538, 127–128. https://doi.org/10.1038/538127a ^ref-9-1
+**[9.1]** Perkel, J. M. (2016). Democratic databases: science on GitHub. *Nature*, 538, 127–128. https://doi.org/10.1038/538127a<span id="ref-9-1"></span>
 
-**[9.2]** DigitalOcean. Hacktoberfest. https://hacktoberfest.com ^ref-9-2
+**[9.2]** DigitalOcean. Hacktoberfest. https://hacktoberfest.com<span id="ref-9-2"></span>
 
-**[9.3]** The Turing Way Community. (2022). *The Turing Way: A handbook for reproducible, ethical and collaborative research*. Zenodo. https://doi.org/10.5281/zenodo.3233853 ^ref-9-3
+**[9.3]** The Turing Way Community. (2022). *The Turing Way: A handbook for reproducible, ethical and collaborative research*. Zenodo. https://doi.org/10.5281/zenodo.3233853<span id="ref-9-3"></span>
 
-**[9.4]** CHAOSS Project. Community Health Analytics in Open Source Software. Linux Foundation. https://chaoss.community/ ^ref-9-4
+**[9.4]** CHAOSS Project. Community Health Analytics in Open Source Software. Linux Foundation. https://chaoss.community/<span id="ref-9-4"></span>
 
-**[9.5]** GitHub. (2023). *Octoverse 2023*. https://github.blog/news-insights/research/the-state-of-open-source-and-ai/ ^ref-9-5
+**[9.5]** GitHub. (2023). *Octoverse 2023*. https://github.blog/news-insights/research/the-state-of-open-source-and-ai/<span id="ref-9-5"></span>
 
-**[9.5b]** GitHub. (2024). *Octoverse 2024*. https://github.blog/news-insights/octoverse/octoverse-2024/ ^ref-9-5b
+**[9.5b]** GitHub. (2024). *Octoverse 2024*. https://github.blog/news-insights/octoverse/octoverse-2024/<span id="ref-9-5b"></span>
 
-**[9.5c]** GitHub. (2025). *Octoverse 2025*. https://octoverse.github.com/ ^ref-9-5c
+**[9.5c]** GitHub. (2025). *Octoverse 2025*. https://octoverse.github.com/<span id="ref-9-5c"></span>
 
-**[9.6]** Codaqui. *Associação Codaqui* (CNPJ: 44.593.429/0001-05). https://www.codaqui.dev/ → [ONG](https://www.codaqui.dev/ong/) | [Projetos](https://www.codaqui.dev/projetos/) | [Timeline](https://www.codaqui.dev/timeline/) | [Código de Conduta](https://www.codaqui.dev/conduta/) | [Transparência](https://opencollective.com/codaqui) ^ref-9-6
+**[9.6]** Codaqui. *Associação Codaqui* (CNPJ: 44.593.429/0001-05). https://www.codaqui.dev/ → [ONG](https://www.codaqui.dev/ong/) | [Projetos](https://www.codaqui.dev/projetos/) | [Timeline](https://www.codaqui.dev/timeline/) | [Código de Conduta](https://www.codaqui.dev/conduta/) | [Transparência](https://opencollective.com/codaqui)<span id="ref-9-6"></span>
 
 ### Referências Complementares
 

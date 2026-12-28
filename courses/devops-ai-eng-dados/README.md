@@ -70,4 +70,4 @@ devops-ai-eng-dados/
     └── 2027/README.md                ← edição preparada
 ```
 
-O arquivo `note_devops_mlops_eng_dados.md` é o ponto de entrada — contém wikilinks (`[[...]]`) para todas as outras notas.
+O arquivo `note_devops_mlops_eng_dados.md` é o ponto de entrada — contém links Markdown relativos para todas as outras notas.

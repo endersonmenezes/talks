@@ -1,14 +1,14 @@
 ---
 title: "Evaluation 05 — Calendário de Apresentações (remarcado)"
 type: evaluation
-status: completed
+status: done
 area: career
 project: escola-de-ti
 tags:
   - kind/evaluation
   - area/career
   - project/escola-de-ti
-  - status/completed
+  - status/done
 created: 2026-11-03
 updated: 2026-12-04
 ---

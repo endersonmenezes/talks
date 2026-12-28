@@ -6,6 +6,7 @@ area: career
 project: devops-mlops-eng-dados
 tags:
   - kind/knowledge
+  - area/career
   - resource/devops
   - resource/kubernetes
   - resource/ci-cd
@@ -13,7 +14,7 @@ tags:
   - project/devops-mlops-eng-dados
   - status/active
 created: 2026-04-15
-updated: 2026-09-08
+updated: 2026-12-28
 ---
 # Artefatos do Encontro
 
@@ -32,7 +33,7 @@ flowchart LR
 > 📁 Os arquivos base para os labs já estão no repositório do projeto.
 > Incluem `ci.yml`, `checks.yml`, manifests na pasta `k8s/`, `Makefile` atualizado e `kind-config.yaml`.
 ---
-← [[note_class_01|Encontro 1]] | [[note_devops_mlops_eng_dados|Voltar ao Índice]] | Próximo → [[note_class_03|Encontro 3]]
+← [Encontro 1](note_class_01.md) | [Voltar ao Índice](note_devops_mlops_eng_dados.md) | Próximo → [Encontro 3](note_class_03.md)
 
 # Encontro 2 — CI, Kubernetes Local e DataOps
 

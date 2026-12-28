@@ -1,14 +1,14 @@
 ---
 title: "Recuperação Individual — Prova Prática e Entrevista"
 type: evaluation
-status: completed
+status: done
 area: career
 project: escola-de-ti
 tags:
   - kind/evaluation
   - area/career
   - project/escola-de-ti
-  - status/completed
+  - status/done
 created: 2026-11-24
 updated: 2026-12-28
 ---
@@ -122,11 +122,11 @@ o HEAD final precisa estar verde.
 
 **Enunciado público da track:**
 
-- [README da track](../../evaluation/exam-escola-ti/exams/2026/track-05-recuperacao-individual/README.md)
-- [ENUNCIADO completo](../../evaluation/exam-escola-ti/exams/2026/track-05-recuperacao-individual/ENUNCIADO.md)
-- [Contrato máquina-legível](../../evaluation/exam-escola-ti/exams/2026/track-05-recuperacao-individual/contrato.json)
-- [Rubrica](../../evaluation/exam-escola-ti/exams/2026/track-05-recuperacao-individual/rubrica.json)
-- [Regras comuns](../../evaluation/exam-escola-ti/docs/REGRAS.md)
+- [README da track](https://github.com/endersonmenezes/exam-escola-ti/blob/b206ec758785b8bf9ec91ac9f5f4354f8396e155/exams/2026/track-05-recuperacao-individual/README.md)
+- [ENUNCIADO completo](https://github.com/endersonmenezes/exam-escola-ti/blob/b206ec758785b8bf9ec91ac9f5f4354f8396e155/exams/2026/track-05-recuperacao-individual/ENUNCIADO.md)
+- [Contrato máquina-legível](https://github.com/endersonmenezes/exam-escola-ti/blob/b206ec758785b8bf9ec91ac9f5f4354f8396e155/exams/2026/track-05-recuperacao-individual/contrato.json)
+- [Rubrica](https://github.com/endersonmenezes/exam-escola-ti/blob/b206ec758785b8bf9ec91ac9f5f4354f8396e155/exams/2026/track-05-recuperacao-individual/rubrica.json)
+- [Regras comuns](https://github.com/endersonmenezes/exam-escola-ti/blob/b206ec758785b8bf9ec91ac9f5f4354f8396e155/docs/REGRAS.md)
 
 ## 4. Entrevista presencial
 
