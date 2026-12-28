@@ -11,7 +11,7 @@ tags:
   - resource/teaching
   - status/active
 created: 2026-12-01
-updated: 2026-12-04
+updated: 2026-12-28
 ---
 # Turmas por ano
 
@@ -21,7 +21,8 @@ público das equipes. O script [`sorteio.py`](sorteio.py) fica na raiz de
 
 ## Anos
 
-- [2026](2026/README.md) — edição encerrada: 2 turmas, 15 equipes, banca final e [ranking das equipes](2026/team_ranking.md).
+- [2026](2026/README.md) — edição encerrada: 2 turmas, 15 equipes, banca final, [ranking das equipes](2026/team_ranking.md) e [recuperação individual](2026/individual_recovery.md) concluída.
+- [2027](2027/README.md) — edição preparada: arquivos anuais com placeholders, sem equipes, notas ou calendário preenchidos.
 
 ## Preparar um novo ano
 
@@ -32,6 +33,7 @@ público das equipes. O script [`sorteio.py`](sorteio.py) fica na raiz de
    2026 e adaptando datas, quantidades e links. Copiar também
    `evaluation_05_calendar.md` e `individual_recovery.md` para a pasta do ano quando
    essas atividades existirem, atualizando datas, equipes, track e links.
+   Não copiar nomes, equipes, seeds, notas ou rankings de um ano anterior.
 3. Testar a leitura e realizar o sorteio:
 
    ```bash
@@ -63,7 +65,17 @@ classes/
 ├── sorteio.py
 ├── tests/
 │   └── test_sorteio.py
-└── <ano>/
+├── 2026/                          ← edição encerrada
+│   ├── README.md
+│   ├── class_a.md
+│   ├── class_b.md
+│   ├── evaluation_05_calendar.md
+│   ├── final_jury_presentation.md
+│   ├── individual_recovery.md
+│   ├── team_ranking.md
+│   ├── teams.md
+│   └── src/
+└── 2027/                          ← edição preparada
     ├── README.md
     ├── class_a.md
     ├── class_b.md
@@ -71,8 +83,7 @@ classes/
     ├── final_jury_presentation.md
     ├── individual_recovery.md
     ├── team_ranking.md
-    ├── teams.md
-    └── src/
+    └── teams.md
 ```
 
 Não mover dados privados, notas ou relatórios do teacher para esta árvore pública.

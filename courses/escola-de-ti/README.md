@@ -11,14 +11,18 @@ tags:
   - resource/teaching
   - status/active
 created: 2026-09-07
-updated: 2026-12-04
+updated: 2026-12-28
 ---
 # Escola de TI
 
-Disciplina do curso de **Engenharia de Software** da **UniCesumar**, lecionada em 2026.
+Disciplina do curso de **Engenharia de Software** da **UniCesumar**.
 Simula o dia a dia de trabalho e a organização de um projeto de software, desenvolvido **em equipes**.
 
-**Turmas em 2026:** 2 turmas — edição encerrada, com avaliações e banca concluídas.
+O conteúdo perene — visão geral, avaliações, bibliografia e exemplos — permanece
+nesta pasta. Datas, turmas, equipes e resultados de cada edição ficam em
+[`classes/`](classes/README.md).
+
+**Edições:** [2026 encerrada](classes/2026/README.md) · [2027 preparada](classes/2027/README.md).
 
 ## 🎯 Filosofia da Disciplina
 
@@ -41,12 +45,13 @@ Simula o dia a dia de trabalho e a organização de um projeto de software, dese
 | [`evaluation/evaluation_06_jury_presentation.md`](evaluation/evaluation_06_jury_presentation.md) | 📊 **Avaliação 6** — regras gerais, critérios e links para as bancas de cada ano |
 | [`evaluation/jury_scorecard.md`](evaluation/jury_scorecard.md) | 🏆 **Ficha dos jurados** (estilo hackathon) |
 | [`evaluation/templates/jury_presentation_template.md`](evaluation/templates/jury_presentation_template.md) | 🧩 **Modelo anual da banca** — jurados, sorteio, horários e fechamento |
-| [`classes/2026/individual_recovery.md`](classes/2026/individual_recovery.md) | 🧭 **Recuperação individual** — prova prática de 7 dias + entrevista presencial (50% cada) |
 | [`evaluation/exam-escola-ti/`](evaluation/exam-escola-ti/) | 🧪 **Sistema de provas** (submódulo público) — template único + pastas de ano `exams/<ano>/<track>/` via issueops |
 | [`evaluation/teacher-escola-ti/`](evaluation/teacher-escola-ti/) | 🔒 **Material do docente** (submódulo privado) — decisões, riscos, roteiros, **suítes escondidas** (`suites/<ano>/<track>/`) e guia de correção |
-| [`classes/README.md`](classes/README.md) | 🗂️ **Guia anual** — estrutura das turmas e sorteio reprodutível |
-| [`classes/2026/README.md`](classes/2026/README.md) | 🏫 **Turmas 2026 — edição encerrada** — 2 turmas, 15 equipes, banca e fechamento |
-| [`classes/2026/team_ranking.md`](classes/2026/team_ranking.md) | 🏆 **Ranking das equipes** — classificação visual pela nota final da banca (A6) |
+| [`classes/README.md`](classes/README.md) | 🗂️ **Guia anual** — estrutura das turmas, sorteio reprodutível e ciclo de abertura/fechamento |
+| [`classes/2026/README.md`](classes/2026/README.md) | 🏫 **Turmas 2026 — edição encerrada** — 2 turmas, 15 equipes, banca, ranking e recuperação concluída |
+| [`classes/2026/individual_recovery.md`](classes/2026/individual_recovery.md) | 🧭 **Recuperação individual 2026** — registro histórico da prova prática de 7 dias + entrevista presencial |
+| [`classes/2026/team_ranking.md`](classes/2026/team_ranking.md) | 🏆 **Ranking das equipes 2026** — classificação visual pela nota final da banca (A6) |
+| [`classes/2027/README.md`](classes/2027/README.md) | 🏫 **Turmas 2027 — edição preparada** — arquivos anuais com placeholders |
 
 ## 🗺️ Mapa de Navegação
 
@@ -80,18 +85,27 @@ escola-de-ti/
         └── track-03-crud/    ← prova de CRUD com juiz de testes (suíte pública + implementação de referência)
 
 classes/                           ← registros anuais e sorteio reprodutível
-├── README.md                      ← guia para preparar o próximo ano
+├── README.md                      ← guia para preparar e encerrar cada ano
 ├── sorteio.py                     ← CLI com seed, separada por turma
-└── 2026/
-    ├── teams.md                   ← propósitos e membros das 15 equipes
-    ├── evaluation_05_calendar.md  ← calendário das apresentações ao professor
-    ├── final_jury_presentation.md ← jurados, sorteio e calendário de 2026
-    ├── individual_recovery.md     ← recuperação individual de 2026
-    ├── team_ranking.md            ← ranking final das equipes pela A6
-    ├── class_a.md                 ← 8 equipes da Turma A
-    └── class_b.md                 ← 7 equipes da Turma B
+├── 2026/                          ← edição encerrada
+│   ├── teams.md                   ← propósitos e membros das 15 equipes
+│   ├── evaluation_05_calendar.md  ← calendário das apresentações ao professor
+│   ├── final_jury_presentation.md ← jurados, sorteio e calendário de 2026
+│   ├── individual_recovery.md     ← recuperação individual de 2026
+│   ├── team_ranking.md            ← ranking final das equipes pela A6
+│   ├── class_a.md                 ← 8 equipes da Turma A
+│   └── class_b.md                 ← 7 equipes da Turma B
+└── 2027/                          ← edição preparada, com placeholders
+    ├── README.md
+    ├── teams.md
+    ├── class_a.md
+    ├── class_b.md
+    ├── evaluation_05_calendar.md
+    ├── final_jury_presentation.md
+    ├── individual_recovery.md
+    └── team_ranking.md
 ```
 
 **Para agents:** o material é 100% Markdown + exemplos de código executáveis. Os arquivos de avaliação (`evaluation_0X`) são a fonte da verdade sobre notas e regras; os exemplos em `practical_exam/examples/` ilustram o formato e **não refletem os problemas reais da prova** — as provas reais são publicadas como `exams/<ano>/<track>/` no submódulo `exam-escola-ti` **apenas no dia da prova**.
 
-> ⚖️ **Composição final:** A4, A5 e A6 têm igual peso na média aritmética da disciplina. A edição 2026 foi encerrada com as três avaliações consolidadas.
+> ⚖️ **Composição final:** A4, A5 e A6 têm igual peso na média aritmética da disciplina. A edição 2026 foi encerrada com as três avaliações consolidadas e com a recuperação individual fechada. A edição 2027 está preparada em `classes/2027/`.

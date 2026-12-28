@@ -9,7 +9,7 @@ tags:
   - resource/teaching
   - status/active
 created: 2026-03-17
-updated: 2026-11-09
+updated: 2026-12-28
 ---
 
 # Public Talks & Teaching Hub
@@ -24,7 +24,7 @@ Esta pasta está dividida nos seguintes temas:
 
 - **[`events/`](events/README.md)**: Registros e materiais de eventos que participei ou palestrei.
 - **[`presentations/`](presentations/README.md)**: Tópicos e apresentações base que costumo ministrar.
-- **`courses/`**: Materiais didáticos completos de cursos e disciplinas universitárias ou de pós-graduação.
+- **[`courses/`](courses/README.md)**: Materiais didáticos completos de cursos e disciplinas universitárias ou de pós-graduação.
 - **[`workshops/`](workshops/README.md)**: Trilhas práticas e laboratórios estilo *hands-on*.
 
 ---
@@ -39,9 +39,10 @@ Estes são os temas recorrentes de palestras que possuo materiais base:
 
 ## 🎓 Cursos e Disciplinas (Courses)
 Disciplinas lecionadas com materiais, bibliografia e anotações abertas.
+O padrão de pastas, frontmatter e ciclo anual está em [`courses/README.md`](courses/README.md).
 
-- [DevOps, IA e Engenharia de Dados](courses/devops-ai-eng-dados/README.md)
-- [Escola de TI](courses/escola-de-ti/README.md) — disciplina de Engenharia de Software (UniCesumar, 2026): projeto em equipes, artefatos, avaliações e prova prática
+- [DevOps, IA e Engenharia de Dados](courses/devops-ai-eng-dados/README.md) — pós-graduação em Engenharia de Dados: conteúdo perene e edições em `classes/` ([2026 encerrada](courses/devops-ai-eng-dados/classes/2026/README.md), [2027 preparada](courses/devops-ai-eng-dados/classes/2027/README.md))
+- [Escola de TI](courses/escola-de-ti/README.md) — disciplina de Engenharia de Software (UniCesumar): projeto em equipes, artefatos, avaliações e prova prática; [2026 encerrada](courses/escola-de-ti/classes/2026/README.md), [2027 preparada](courses/escola-de-ti/classes/2027/README.md)
 
 ---
 

@@ -13,7 +13,7 @@ tags:
   - resource/data-engineering
   - status/active
 created: 2026-04-15
-updated: 2026-06-14
+updated: 2026-12-28
 ---
 
 # DevOps e MLOps Aplicado a Engenharia de Dados
@@ -23,7 +23,7 @@ updated: 2026-06-14
 | Item              | Detalhe                                                                       |
 | ----------------- | ----------------------------------------------------------------------------- |
 | **Carga horária** | 30 horas                                                                      |
-| **Período**       | Junho e Julho de 2026, com o apoio da [UNICIVE](https://unicive.com/)         |
+| **Período**       | Definido em cada edição anual; ver [`classes/README.md`](classes/README.md). Apoio da [UNICIVE](https://unicive.com/) |
 | **Formato**       | 3 encontros de ~10h (~4h teoria + ~4h prática em sala + ~2h aplicação/tarefa) |
 | **Público**       | Pós-graduação / Especialização (nível misto)                                  |
 | **Infra**         | Open source local (Podman, Podman Compose, Kind)                              |

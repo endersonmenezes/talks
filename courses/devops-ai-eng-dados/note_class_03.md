@@ -1,7 +1,7 @@
 ---
 title: Encontro 3 — MLOps e Operacionalização de Modelos
 type: knowledge
-status: draft
+status: active
 area: career
 project: devops-mlops-eng-dados
 tags:
@@ -11,9 +11,9 @@ tags:
   - resource/mlops
   - resource/devops
   - resource/data-engineering
-  - status/draft
+  - status/active
 created: 2026-04-15
-updated: 2026-06-26
+updated: 2026-12-28
 ---
 # Artefatos do Encontro
 

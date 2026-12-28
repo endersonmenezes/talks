@@ -13,12 +13,15 @@ tags:
   - resource/data-engineering
   - status/active
 created: 2026-04-15
-updated: 2026-06-14
+updated: 2026-12-28
 ---
 # DevOps e MLOps Aplicado a Engenharia de Dados
 
-Disciplina para pós-graduação/especialização em Engenharia de Dados.
-**Aplicação:** Junho e Julho de 2026, com o apoio da [UNICIVE](https://unicive.com/).
+Disciplina para pós-graduação/especialização em Engenharia de Dados, com o apoio da [UNICIVE](https://unicive.com/).
+O conteúdo perene — ementa, encontros, avaliação e bibliografia — permanece nesta pasta.
+Datas e registros de cada aplicação ficam em [`classes/`](classes/README.md).
+
+**Edições:** [2026 encerrada](classes/2026/README.md) · [2027 preparada](classes/2027/README.md).
 **Repositório Base Oficial:** [endersonmenezes/pos-ia-eng-devops](https://github.com/endersonmenezes/pos-ia-eng-devops)
 
 ## 📂 Estrutura
@@ -31,7 +34,9 @@ Disciplina para pós-graduação/especialização em Engenharia de Dados.
 | [`note_class_03.md`](note_class_03.md)                             | 📅 **Encontro 3** — MLOps: MLflow, DVC e model serving                               |
 | [`note_evaluation.md`](note_evaluation.md)                         | 📊 **Avaliação** — rubrica, pesos, reposição de faltas, bônus                        |
 | [`note_bibliography.md`](note_bibliography.md)                     | 📚 **Bibliografia** — 15 livros, 7 papers (DOI), whitepapers, docs oficiais          |
-| `assets/`                                                          | 📎 Anexos (slides, diagramas, materiais de apoio)                                    |
+| [`classes/README.md`](classes/README.md)                           | 🗂️ **Guia anual** — preparação, aplicação e fechamento de cada edição               |
+| [`classes/2026/README.md`](classes/2026/README.md)                 | 🏫 **Edição 2026 — encerrada** — junho e julho de 2026                               |
+| [`classes/2027/README.md`](classes/2027/README.md)                 | 🏫 **Edição 2027 — preparada** — placeholders para a próxima aplicação               |
 
 ## 🎯 Formato
 
@@ -51,12 +56,18 @@ Disciplina para pós-graduação/especialização em Engenharia de Dados.
 ## 🗺️ Mapa de Navegação
 
 ```
-note_devops_mlops_eng_dados (índice)
-├── note_class_01 (DevOps fundamentals)
-├── note_class_02 (CI + Kubernetes local)
-├── note_class_03 (MLOps)
-├── note_evaluation (método de avaliação)
-└── note_bibliography (referências)
+devops-ai-eng-dados/
+├── README.md                         ← você está aqui (índice)
+├── note_devops_mlops_eng_dados.md    ← ementa e visão geral
+├── note_class_01.md                  ← Encontro 1
+├── note_class_02.md                  ← Encontro 2
+├── note_class_03.md                  ← Encontro 3
+├── note_evaluation.md                ← método de avaliação
+├── note_bibliography.md              ← referências
+└── classes/
+    ├── README.md                     ← guia anual
+    ├── 2026/README.md                ← edição encerrada
+    └── 2027/README.md                ← edição preparada
 ```
 
 O arquivo `note_devops_mlops_eng_dados.md` é o ponto de entrada — contém wikilinks (`[[...]]`) para todas as outras notas.

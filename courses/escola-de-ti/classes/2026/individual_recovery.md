@@ -1,18 +1,23 @@
 ---
 title: "Recuperação Individual — Prova Prática e Entrevista"
 type: evaluation
-status: active
+status: completed
 area: career
 project: escola-de-ti
 tags:
   - kind/evaluation
   - area/career
   - project/escola-de-ti
-  - status/active
+  - status/completed
 created: 2026-11-24
-updated: 2026-12-04
+updated: 2026-12-28
 ---
 # Recuperação Individual — Prova Prática e Entrevista
+
+**Edição 2026 encerrada.** A recuperação individual desta edição foi concluída
+junto com o fechamento do ano letivo. Este documento permanece como registro
+público do formato aplicado em 2026. Resultados e notas individuais não são
+publicados neste repositório.
 
 Avaliação individual para consolidação das competências da disciplina, composta
 por uma **prova prática online de sete dias** e uma **entrevista presencial de
